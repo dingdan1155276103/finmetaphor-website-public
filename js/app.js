@@ -52,7 +52,7 @@
       kwicDisabled: "Restricted data",
       kwicNotice: "The bilingual keyword-in-context view is omitted from the public release because it would expose restricted news excerpts.",
       codebookNote: "Public release: authentic corpus examples are redacted; definitions, decision rules and statistics are retained.",
-      reportNote: "Public release: authentic news excerpts are redacted; researcher-authored explanatory text and references are retained.",
+      reportNote: "Public release: authentic news excerpts are redacted; researcher-authored explanatory text and in-text citations are retained.",
     },
     "zh-Hant": {
       status: "公開彙總資料 · 已排除受限來源節錄",
@@ -61,7 +61,7 @@
       kwicDisabled: "受限資料",
       kwicNotice: "公開版本不提供雙語關鍵詞脈絡檢視，以避免公開受限新聞節錄。",
       codebookNote: "公開版本：真實語料示例已遮蔽；定義、判定規則及統計資料予以保留。",
-      reportNote: "公開版本：真實新聞節錄已遮蔽；研究者撰寫的說明文字及參考文獻予以保留。",
+      reportNote: "公開版本：真實新聞節錄已遮蔽；研究者撰寫的說明文字及文內引用予以保留。",
     },
   };
 

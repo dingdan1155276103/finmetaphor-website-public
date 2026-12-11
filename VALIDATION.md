@@ -11,7 +11,11 @@
 - Authentic Codebook example cells redacted.
 - Learning Report structure, explanatory text, citations and references
   retained.
-- Nine restricted report/declaration blocks redacted.
+- Eight restricted report/declaration blocks redacted.
+- The AI Declaration's researcher-authored error discussion is retained in full,
+  including the brief lexical example `rising` → `提高`.
+- The duplicate References section is removed from the Learning Report page.
+- All eight references remain on the dedicated References page.
 - Exact full-field and sentence-level scans against the private corpus:
   zero restricted matches.
 - Article IDs and candidate IDs present in the public build: zero.

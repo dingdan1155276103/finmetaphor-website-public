@@ -6,11 +6,11 @@
     "ai_declaration_source_paragraph_index": 169,
     "content_language": "en",
     "content_mode": "redacted_public_release",
-    "learning_report_blocks": 106,
+    "learning_report_blocks": 97,
     "ai_declaration_blocks": 13,
     "public_redaction": true,
-    "redacted_blocks": 9,
-    "public_note": "Researcher-authored explanatory text, structure, citations and references are retained. Restricted bilingual news examples are redacted."
+    "redacted_blocks": 8,
+    "public_note": "Researcher-authored explanatory text, structure and in-text citations are retained. Restricted bilingual news examples are redacted; the consolidated References page is authoritative."
   },
   "learning_report": [
     {
@@ -594,60 +594,6 @@
       "kind": "paragraph",
       "level": 0,
       "text": "Overall, this research has allowed me to learn more comprehensively about the application of AI in translation studies. It can do far more than generate translations, including processing corpus data, conducting linguistic analysis, programming and visualising research outcomes. However, despite its efficiency, manual verification by the researcher is still necessary. Besides, more rigorous AI-assisted research procedures should be developed to improve research quality."
-    },
-    {
-      "source_paragraph_index": 158,
-      "kind": "section_heading",
-      "level": 2,
-      "text": "References"
-    },
-    {
-      "source_paragraph_index": 159,
-      "kind": "reference",
-      "level": 0,
-      "text": "Charteris-Black, J., & Ennis, T. (2001). A comparative study of metaphor in Spanish and English financial reporting. English for Specific Purposes, 20(3), 249–266. https://doi.org/10.1016/S0889-4906(00)00009-0"
-    },
-    {
-      "source_paragraph_index": 160,
-      "kind": "reference",
-      "level": 0,
-      "text": "Lakoff, G., & Johnson, M. (1980). Metaphors we live by. University of Chicago Press."
-    },
-    {
-      "source_paragraph_index": 161,
-      "kind": "reference",
-      "level": 0,
-      "text": "Lei, Y. (2011). Metaphors in Chinese literary translation: A case study of Fortress Besieged [Master’s thesis, University of Macau]. https://library.um.edu.mo/etheses/b25255290_ft.pdf"
-    },
-    {
-      "source_paragraph_index": 162,
-      "kind": "reference",
-      "level": 0,
-      "text": "Newmark, P. (1988). Approaches to translation. Prentice Hall."
-    },
-    {
-      "source_paragraph_index": 163,
-      "kind": "reference",
-      "level": 0,
-      "text": "Pragglejaz Group. (2007). MIP: A method for identifying metaphorically used words in discourse. Metaphor and Symbol, 22(1), 1–39. https://doi.org/10.1080/10926480709336752"
-    },
-    {
-      "source_paragraph_index": 164,
-      "kind": "reference",
-      "level": 0,
-      "text": "Schäffner, C. (2004). Metaphor and translation: Some implications of a cognitive approach. Journal of Pragmatics, 36(7), 1253–1269. https://doi.org/10.1016/j.pragma.2003.10.012"
-    },
-    {
-      "source_paragraph_index": 165,
-      "kind": "reference",
-      "level": 0,
-      "text": "Turenne, N. (2021). Financial news dataset for text mining (Version 2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5591908"
-    },
-    {
-      "source_paragraph_index": 166,
-      "kind": "reference",
-      "level": 0,
-      "text": "Wang, X. (2026). A bibliometric mapping of metaphor research in Chinese business translation: Trends, gaps, and methodological insights. Linguaculture, 17(1), 124–151. https://doi.org/10.47743/lincu-2026-1-0449"
     }
   ],
   "ai_declaration": [
@@ -727,7 +673,7 @@
       "source_paragraph_index": 186,
       "kind": "paragraph",
       "level": 0,
-      "text": "[Restricted corpus-example sentence omitted from the public build. The full AI Declaration remains available in the private instructor repository.]"
+      "text": "During manual verification, I found that the translation of “rising” as “提高” had been classified as demetaphorisation. However, considering that “提高” may also convey the concept of upward movement, I marked it as uncertain. After consulting dictionary definitions, I reclassified the translation strategy as metaphor retention and documented this example as a boundary case in the codebook. Meanwhile, I instructed AI to re-examine previously annotated entries to determine whether similar errors had occurred."
     }
   ],
   "references": [
