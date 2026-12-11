@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="FinMetaphor Corpus — a bilingual academic corpus platform for conceptual metaphor translation research.">
+  <title>FinMetaphor Corpus</title>
+  <link rel="stylesheet" href="css/style.css?v=2026-12-11.1">
+  <script src="js/i18n.js?v=2026-12-11.1" defer></script>
+  <script src="js/charts.js?v=2026-12-11.1" defer></script>
+  <script src="js/app.js?v=2026-12-11.1" defer></script>
+</head>
+<body class="public-build">
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="?section=home" data-section="home">
+        <span class="brand-mark" aria-hidden="true">FM</span>
+        <span>
+          <strong data-i18n="common.corpusName">FinMetaphor Corpus</strong>
+          <small data-i18n="common.projectTitle">A Corpus-based Study of Conceptual Metaphor Translation in Financial News</small>
+        </span>
+      </a>
+      <div class="header-controls">
+        <label class="language-control" for="language-switch">
+          <span data-i18n="switchLabel">Language</span>
+          <select id="language-switch">
+            <option value="en">English</option>
+            <option value="zh-Hant">繁體中文</option>
+          </select>
+        </label>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" data-i18n="menu">Menu</button>
+      </div>
+    </div>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="?section=home" data-section="home" data-i18n="nav.home">Home</a>
+      <a href="?section=explorer" data-section="explorer" data-i18n="nav.explorer">Corpus Explorer</a>
+      <a href="?section=visualisations" data-section="visualisations" data-i18n="nav.visualisations">Visualisations</a>
+      <a href="?section=codebook" data-section="codebook" data-i18n="nav.codebook">Codebook</a>
+      <a href="?section=methodology" data-section="methodology" data-i18n="nav.methodology">Methodology</a>
+      <a href="?section=learning" data-section="learning" data-i18n="nav.learning">Learning Report</a>
+      <a href="?section=ai" data-section="ai" data-i18n="nav.ai">AI Declaration</a>
+      <a href="?section=references" data-section="references" data-i18n="nav.references">References</a>
+    </nav>
+  </header>
+
+  <div class="data-status" id="data-status" aria-live="polite">
+    <span class="status-dot"></span>
+    <span id="data-status-text">Loading corpus metadata…</span>
+  </div>
+  <details class="data-integrity" id="data-integrity">
+    <summary data-i18n="common.integritySummary">Data integrity details</summary>
+    <div>
+      <strong data-i18n="common.integrityHash">SHA-256</strong>
+      <code id="integrity-hash">—</code>
+    </div>
+  </details>
+
+  <main id="main-content">
+    <section class="page active" data-page="home">
+      <div class="hero">
+        <p class="kicker" data-i18n="home.kicker">Corpus research platform</p>
+        <h1 data-i18n="common.projectTitle">A Corpus-based Study of Conceptual Metaphor Translation in Financial News</h1>
+        <p class="hero-copy" data-i18n="home.intro">An academic corpus interface for exploring conceptual metaphor translation in bilingual financial news.</p>
+        <div class="hero-summary">
+          <div class="section-heading">
+            <div>
+              <p class="kicker" data-i18n="common.aggregateBadge">Aggregate summary</p>
+              <h2 data-i18n="home.overviewTitle">Corpus at a glance</h2>
+            </div>
+          </div>
+          <p data-i18n="home.overview">Statistics below are calculated directly from the frozen 1,000-entry V4 corpus.</p>
+          <div class="stat-grid" id="home-stats">
+            <div class="stat"><strong id="stat-total">—</strong><span data-i18n="home.entries">Corpus entries</span></div>
+            <div class="stat"><strong id="stat-verified">—</strong><span data-i18n="home.verified">Manually verified</span></div>
+            <div class="stat"><strong id="stat-unverified">—</strong><span data-i18n="home.unverified">Not yet verified</span></div>
+            <div class="stat"><strong id="stat-coverage">—</strong><span data-i18n="home.coverage">Verification coverage</span></div>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a class="button primary" href="?section=explorer" data-section="explorer" data-i18n="home.explore">Explore the corpus</a>
+          <a class="button secondary" href="?section=visualisations" data-section="visualisations" data-i18n="home.visualise">Open visualisations</a>
+        </div>
+      </div>
+
+      <div class="two-column">
+        <section class="content-section">
+          <h2 data-i18n="home.frameworksTitle">Analytical foundations</h2>
+          <p data-i18n="home.frameworks">Conceptual Metaphor Theory, the Metaphor Identification Procedure, and an operational adaptation of Newmark's translation procedures.</p>
+          <div class="tag-row">
+            <span>Lakoff &amp; Johnson (1980)</span>
+            <span>Pragglejaz Group (2007)</span>
+            <span>Newmark (1988)</span>
+          </div>
+        </section>
+        <section class="content-section notice">
+          <h2 data-i18n="home.rightsTitle">Publication status</h2>
+          <p data-i18n="home.rights">This public site presents aggregate research results only. The complete bilingual corpus and source-linked examples remain restricted pending Financial Times reuse permission.</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="page" data-page="explorer">
+      <div class="page-heading">
+        <p class="kicker" data-i18n="common.localDataBadge">Local corpus data</p>
+        <h1 data-i18n="explorer.title">Corpus Explorer</h1>
+        <p data-i18n="explorer.intro">Search and filter the complete frozen corpus. Click a highlighted expression to retrieve related entries.</p>
+      </div>
+      <div class="view-switch" id="explorer-view-switch" role="group" aria-label="Corpus view">
+        <button type="button" class="active" data-view-mode="cards" data-i18n="common.cardsView">Detailed cards</button>
+        <button type="button" data-view-mode="table" data-i18n="common.tableView">Compact table</button>
+      </div>
+      <div id="explorer-unavailable" class="notice" hidden data-i18n="common.corpusUnavailable">Local corpus data are unavailable. Add the generated local corpus JSON to enable the full explorer.</div>
+      <form class="filter-panel" data-filter-scope aria-label="Corpus filters">
+        <label class="search-field">
+          <span data-i18n="common.search">Search</span>
+          <input class="filter-search" name="q" type="search" autocomplete="off" data-i18n-placeholder="explorer.searchPlaceholder" placeholder="Search English or Chinese titles, passages, or expressions">
+        </label>
+        <label><span data-i18n="explorer.category">Metaphor category</span><select class="filter-category" name="category"></select></label>
+        <label><span data-i18n="explorer.strategy">Translation strategy</span><select class="filter-strategy" name="strategy"></select></label>
+        <label><span data-i18n="explorer.verification">Verification status</span><select class="filter-verification" name="verified"></select></label>
+        <button class="button secondary filter-reset" type="button" data-i18n="explorer.reset">Reset filters</button>
+      </form>
+      <div class="active-filters" id="active-filters"></div>
+      <p class="result-meta" id="result-count"></p>
+      <div class="corpus-list" id="corpus-results"></div>
+      <div class="table-wrap" id="corpus-table-view" hidden>
+        <table class="corpus-table">
+          <thead><tr id="corpus-table-head"></tr></thead>
+          <tbody id="corpus-table-body"></tbody>
+        </table>
+      </div>
+      <nav class="pagination" id="pagination" aria-label="Corpus result pages"></nav>
+    </section>
+
+    <section class="page" data-page="visualisations">
+      <div class="page-heading">
+        <p class="kicker" data-i18n="common.aggregateBadge">Aggregate summary</p>
+        <h1 data-i18n="visuals.title">Visualisations</h1>
+        <p data-i18n="visuals.intro">All charts share the current filters. Select a category, strategy, or matrix cell to cross-filter the corpus.</p>
+      </div>
+      <div class="distribution-mode" id="distribution-mode" role="group" aria-label="Distribution mode">
+        <button type="button" class="active" data-dist-mode="overall" data-i18n="visuals.overallMode">Overall distribution</button>
+        <button type="button" data-dist-mode="filtered" data-i18n="visuals.filteredMode">Filtered distribution</button>
+      </div>
+      <p class="distribution-note" id="distribution-mode-note"></p>
+      <form class="filter-panel" data-filter-scope aria-label="Visualisation filters">
+        <label class="search-field">
+          <span data-i18n="common.search">Search</span>
+          <input class="filter-search" name="q" type="search" autocomplete="off" data-i18n-placeholder="explorer.searchPlaceholder" placeholder="Search English or Chinese titles, passages, or expressions">
+        </label>
+        <label><span data-i18n="explorer.category">Metaphor category</span><select class="filter-category" name="category"></select></label>
+        <label><span data-i18n="explorer.strategy">Translation strategy</span><select class="filter-strategy" name="strategy"></select></label>
+        <label><span data-i18n="explorer.verification">Verification status</span><select class="filter-verification" name="verified"></select></label>
+      </form>
+      <div class="visual-filter-toolbar">
+        <div class="active-filters" id="visual-active-filters"></div>
+        <button class="button primary visual-reset-all" id="visual-reset-all" type="button" data-i18n="visuals.resetAllFilters">Reset all filters</button>
+      </div>
+      <div class="visual-grid">
+        <section class="visual-panel wide">
+          <div class="visual-heading"><h2 data-i18n="visuals.rq1Title">RQ1: Category frequency</h2><span class="chart-status" id="bar-total"></span></div>
+          <div class="chart-context" id="bar-context"></div>
+          <div id="bar-chart" class="chart" role="img"></div>
+          <p class="caption" data-i18n="visuals.rq1Caption">Bars show the number of corpus entries assigned to each operational metaphor category. Select a bar to filter all views.</p>
+        </section>
+        <section class="visual-panel wide compact-panel">
+          <div class="visual-heading"><h2 data-i18n="visuals.rq2Title">RQ2: Strategy frequency</h2><span class="chart-status" id="strategy-total"></span></div>
+          <div class="chart-context" id="strategy-context"></div>
+          <div id="strategy-summary" class="strategy-summary"></div>
+          <p class="image-preservation-summary" id="image-preservation-summary"></p>
+          <p class="caption" data-i18n="visuals.rq2Caption">This compact summary shows the distribution of the six operational translation strategies.</p>
+        </section>
+        <section class="visual-panel wide">
+          <h2 data-i18n="visuals.rq3Title">RQ3: Category-to-strategy flows</h2>
+          <div class="chart-context" id="sankey-context"></div>
+          <div id="sankey-chart" class="chart" role="img"></div>
+          <p class="caption" data-i18n="visuals.rq3Caption">The Sankey diagram links metaphor categories to translation strategies. Wider flows represent more entries.</p>
+        </section>
+        <section class="visual-panel wide">
+          <div class="visual-heading">
+            <h2 data-i18n="visuals.heatmapTitle">RQ2 and RQ3: Category–strategy heatmap</h2>
+            <div class="segmented" role="group">
+              <button type="button" class="active" data-heat-mode="frequency" data-i18n="visuals.frequencyMode">Frequency</button>
+              <button type="button" data-heat-mode="percent" data-i18n="visuals.percentMode">Within-category %</button>
+            </div>
+          </div>
+          <div class="chart-context" id="heatmap-context"></div>
+          <div id="heatmap-chart" class="heatmap" role="img"></div>
+          <p class="caption" data-i18n="visuals.heatmapCaption">Rows are metaphor categories and columns are strategies. Select frequency or within-category percentage mode; select a cell to filter.</p>
+        </section>
+        <section class="visual-panel wide">
+          <div class="visual-heading">
+            <h2 data-i18n="visuals.kwicTitle">Bilingual keyword-in-context (KWIC) viewer</h2>
+            <div class="kwic-controls">
+              <label><span data-i18n="visuals.keywordLabel">Keyword</span><select id="kwic-keyword"></select></label>
+              <label><span data-i18n="visuals.windowLabel">Context window</span><input id="kwic-window" type="range" min="8" max="60" step="4" value="24"><output id="kwic-window-value">24</output></label>
+            </div>
+          </div>
+          <div class="chart-context" id="kwic-context"></div>
+          <div class="table-wrap kwic-wrap"><table class="kwic-table"><thead id="kwic-head"></thead><tbody id="kwic-body"></tbody></table></div>
+          <p class="result-meta" id="kwic-count"></p>
+          <nav class="pagination" id="kwic-pagination" aria-label="KWIC result pages"></nav>
+          <p class="caption" data-i18n="visuals.kwicCaption">This view answers how selected retrieval keywords occur in aligned English and Chinese financial-news entries. Change the keyword and context window to examine authentic bilingual context.</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="page" data-page="codebook">
+      <div class="page-heading">
+        <p class="kicker" data-i18n="codebook.versionLabel">Codebook V4 · Researcher-approved</p>
+        <h1 data-i18n="codebook.title">Codebook</h1>
+        <p data-i18n="codebook.intro">The five metaphor categories and six translation strategies are operational classifications developed for this study. They are not exact reproductions of the cited authors' taxonomies.</p>
+      </div>
+      <section class="content-section codebook-source-summary">
+        <p class="kicker" data-i18n="codebook.sourceTitle">Authoritative source</p>
+        <h2 id="codebook-source-name">Codebook_V4_Revised.docx</h2>
+        <p id="codebook-source-meta"></p>
+        <div id="codebook-current-status" class="codebook-current-status"></div>
+      </section>
+      <section id="approved-codebook" class="codebook-document" aria-live="polite"></section>
+      <section class="content-section notice">
+        <h2 data-i18n="codebook.exampleStatusNoteTitle">Example status</h2>
+        <p data-i18n="codebook.exampleStatusNote">Example labels distinguish verified authentic excerpts, provisional calibration material and constructed illustrative examples. Example status does not replace independent manual source verification.</p>
+      </section>
+      <p class="codebook-references-note"><span data-i18n="codebook.referencesNoteBefore">For full bibliographic details of the theoretical frameworks and data sources cited in this Codebook, please refer to the </span><a href="?section=references" data-section="references" data-i18n="codebook.referencesLink">References page</a><span data-i18n="codebook.referencesNoteAfter">.</span></p>
+    </section>
+
+    <section class="page" data-page="methodology">
+      <div class="page-heading">
+        <p class="kicker" data-i18n="methodKicker">Method</p>
+        <h1 data-i18n="methodology.title">Methodology</h1>
+        <p data-i18n="methodology.intro">This website presents the frozen output of a keyword-triggered, contextually screened bilingual corpus.</p>
+      </div>
+      <section class="content-section">
+        <h2 data-i18n="methodology.unitsTitle">Units of analysis</h2>
+        <p data-i18n="methodology.unitsText">Article counts, keyword occurrences, candidate occurrences, annotation units and random seeds are separate units and are not interchangeable.</p>
+        <div class="unit-grid" id="methodology-units"></div>
+      </section>
+      <div class="method-grid">
+        <section class="content-section"><h2 data-i18n="methodology.dataTitle">Corpus and sampling</h2><p data-i18n="methodology.dataText">The source dataset is FT-en-zh. The fixed randomised queue was screened sequentially, expanded from the frozen 500-entry V3 baseline to 1,000 final eligible V4 entries.</p></section>
+        <section class="content-section"><h2 data-i18n="methodology.identificationTitle">Metaphor identification</h2><p data-i18n="methodology.identificationText">The study applies the Metaphor Identification Procedure to the complete lexical unit, considering contextual meaning, basic meaning, cross-domain contrast, and financial-domain relevance.</p></section>
+        <section class="content-section"><h2 data-i18n="methodology.translationTitle">Translation analysis</h2><p data-i18n="methodology.translationText">Aligned Chinese expressions are analysed under the same MIP principles. Translation strategies T1–T6 are operational adaptations of Newmark's procedures.</p></section>
+        <section class="content-section"><h2 data-i18n="methodology.verificationTitle">Verification</h2><p data-i18n="methodology.verificationText">All 25 pilot entries are separately manually source-verified. Final-corpus verification uses two stages: 50 V3 entries plus 50 additional V4 entries, including replacements, for 100 of 1,000 entries.</p></section>
+        <section class="content-section"><h2 data-i18n="methodology.limitsTitle">Interpretive limits</h2><p data-i18n="methodology.limitsText">The corpus contains eligible keyword-triggered units, not every metaphor in financial news. Findings are limited to this population and coding framework.</p></section>
+      </div>
+      <section class="content-section">
+        <h2 data-i18n="methodology.workflowTitle">Research workflow</h2>
+        <div class="workflow-diagram" id="workflow-diagram"></div>
+      </section>
+      <div class="two-column">
+        <section class="content-section"><h2 data-i18n="methodology.seedsTitle">Random seeds</h2><p data-i18n="methodology.seedsText">Seed 2028 fixed the candidate queue; seed 2029 selected the V3 review sample; seed 2030 selected the additional V4 review sample.</p><div id="methodology-seeds" class="metric-list"></div></section>
+        <section class="content-section"><h2 data-i18n="methodology.sourceTitle">Original dataset and derived corpus</h2><p data-i18n="methodology.sourceText">The first collection stage applied the documented keyword rules. The later contextual re-screen independently re-evaluated eligible cases under the frozen MIP and codebook rules.</p><div id="methodology-source" class="metric-list"></div></section>
+      </div>
+      <div class="two-column">
+        <section class="content-section"><h2 data-i18n="methodology.ruleBasedTitle">Stage 1: Keyword-triggered collection</h2><div id="methodology-rule-based" class="metric-list"></div></section>
+        <section class="content-section"><h2 data-i18n="methodology.contextualTitle">Stage 2: Contextual re-screening</h2><div id="methodology-contextual" class="metric-list"></div></section>
+      </div>
+      <section class="content-section"><h2 data-i18n="methodology.rejectionTitle">Documented contextual-screen exclusions</h2><div class="table-wrap"><table class="data-table"><thead id="methodology-rejection-head"></thead><tbody id="methodology-rejection-body"></tbody></table></div></section>
+      <section class="content-section"><h2 data-i18n="methodology.revisionHistoryTitle">Codebook revision history</h2><div id="methodology-revisions"></div></section>
+      <section class="content-section"><h2 data-i18n="methodology.verificationSummaryTitle">Manual verification summary</h2><div id="methodology-verification" class="metric-list"></div></section>
+    </section>
+
+    <section class="page" data-page="learning">
+      <div class="page-heading">
+        <p class="kicker" data-i18n="learning.kicker">Final research report</p>
+        <h1 data-i18n="learning.title">Learning Report</h1>
+        <p data-i18n="learning.intro">The final researcher-authored Learning Report, reproduced verbatim.</p>
+      </div>
+      <section class="content-section report-source-summary">
+        <p class="kicker" data-i18n="learning.sourceTitle">Source document</p>
+        <h2 id="learning-source-name">Learning Report.docx</h2>
+        <p id="learning-source-meta" class="report-source-meta"></p>
+        <p class="report-verbatim-note" data-i18n="learning.verbatimNote">The academic text remains in the researcher’s original English wording. No translation or editorial rewriting has been added.</p>
+      </section>
+      <article id="learning-report-content" class="report-document" lang="en" aria-live="polite"></article>
+    </section>
+
+    <section class="page" data-page="ai">
+      <div class="page-heading">
+        <p class="kicker" data-i18n="ai.kicker">Researcher disclosure</p>
+        <h1 data-i18n="ai.title">AI Declaration</h1>
+        <p data-i18n="ai.intro">The final researcher-authored AI Declaration, reproduced verbatim.</p>
+      </div>
+      <section class="content-section report-source-summary">
+        <p class="kicker" data-i18n="ai.sourceTitle">Source document</p>
+        <h2 id="ai-source-name">Learning Report.docx</h2>
+        <p id="ai-source-meta" class="report-source-meta"></p>
+        <p class="report-verbatim-note" data-i18n="ai.verbatimNote">The declaration remains in the researcher’s original English wording. No translation or editorial rewriting has been added.</p>
+      </section>
+      <article id="ai-declaration-content" class="report-document" lang="en" aria-live="polite"></article>
+    </section>
+
+    <section class="page" data-page="references">
+      <div class="page-heading">
+        <p class="kicker" data-i18n="bibliographyKicker">Bibliography</p>
+        <h1 data-i18n="references.title">References</h1>
+        <p data-i18n="references.intro">Works underpinning the operational codebook and corpus documentation.</p>
+      </div>
+      <section class="content-section references-list">
+        <p>Charteris-Black, J., &amp; Ennis, T. (2001). A comparative study of metaphor in Spanish and English financial reporting. <em>English for Specific Purposes, 20</em>(3), 249–266. <a href="https://doi.org/10.1016/S0889-4906(00)00009-0">https://doi.org/10.1016/S0889-4906(00)00009-0</a></p>
+        <p>Lakoff, G., &amp; Johnson, M. (1980). <em>Metaphors we live by</em>. University of Chicago Press.</p>
+        <p>Lei, Y. (2011). <em>Metaphors in Chinese literary translation: A case study of Fortress Besieged</em> [Master’s thesis, University of Macau]. <a href="https://library.um.edu.mo/etheses/b25255290_ft.pdf">https://library.um.edu.mo/etheses/b25255290_ft.pdf</a></p>
+        <p>Newmark, P. (1988). <em>Approaches to translation</em>. Prentice Hall.</p>
+        <p>Pragglejaz Group. (2007). MIP: A method for identifying metaphorically used words in discourse. <em>Metaphor and Symbol, 22</em>(1), 1–39. <a href="https://doi.org/10.1080/10926480709336752">https://doi.org/10.1080/10926480709336752</a></p>
+        <p>Schäffner, C. (2004). Metaphor and translation: Some implications of a cognitive approach. <em>Journal of Pragmatics, 36</em>(7), 1253–1269. <a href="https://doi.org/10.1016/j.pragma.2003.10.012">https://doi.org/10.1016/j.pragma.2003.10.012</a></p>
+        <p>Wang, X. (2026). A bibliometric mapping of metaphor research in Chinese business translation: Trends, gaps, and methodological insights. <em>Linguaculture, 17</em>(1), 124–151. <a href="https://doi.org/10.47743/lincu-2026-1-0449">https://doi.org/10.47743/lincu-2026-1-0449</a></p>
+        <p class="reference-note">Verified edition metadata: Prentice Hall/Phoenix ELT, 1988, xiii + 199 pp., ISBN 978-0-13-043795-2. Procedure wording and page numbers remain to be verified. <a href="https://openlibrary.org/books/OL18231681M">Open Library edition record</a></p>
+        <h2 data-i18n="references.datasetTitle">Datasets</h2>
+        <h3 data-i18n="references.sourceDataset">Original source dataset</h3>
+        <p>Turenne, N. (2021). <em>Financial news dataset for text mining</em> (Version 2) [Data set]. Zenodo. <a href="https://doi.org/10.5281/zenodo.5591908">https://doi.org/10.5281/zenodo.5591908</a></p>
+        <p><a href="https://zenodo.org/records/5591908">Zenodo record 5591908</a> · <a href="https://doi.org/10.5281/zenodo.5569112">Concept DOI 10.5281/zenodo.5569112</a></p>
+        <h3 data-i18n="references.derivedDataset">Derived research dataset</h3>
+        <p>FinMetaphor Corpus. (2026). <em>A corpus-based study of conceptual metaphor translation in financial news</em> [Derived research corpus; local research copy].</p>
+        <h3 data-i18n="references.license">Dataset licence</h3>
+        <p><a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International</a>. <span data-i18n="references.permission">Underlying Financial Times reuse permission remains unresolved.</span></p>
+      </section>
+      <section class="content-section notice">
+        <h2 data-i18n="references.reviewTitle">Researcher review required</h2>
+        <p data-i18n="references.reviewText">The dataset citation and DOI have been checked against the recorded Zenodo metadata. Exact page-level citations for Newmark's procedures and remaining target-language lexical checks still require researcher verification; no unverified page numbers are claimed.</p>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong data-i18n="common.corpusName">FinMetaphor Corpus</strong>
+      <p data-i18n="common.copy">Copyright statement: full bilingual corpus text remains local pending resolution of Financial Times reuse permission.</p>
+    </div>
+    <a href="?section=home" data-section="home">↑</a>
+  </footer>
+
+  <template id="entry-template">
+    <article class="corpus-entry">
+      <div class="entry-header">
+        <div><p class="entry-id"></p><h2 class="entry-title-en"></h2><p class="entry-title-zh" lang="zh-Hans"></p></div>
+        <div class="entry-badges"></div>
+      </div>
+      <dl class="entry-meta"></dl>
+      <div class="entry-passages">
+        <section><h3 class="source-label"></h3><p class="source-passage"></p></section>
+        <section><h3 class="target-label"></h3><p class="target-passage" lang="zh-Hans"></p></section>
+      </div>
+      <details>
+        <summary></summary>
+        <div class="evidence-grid">
+          <section><h4 class="mapping-label"></h4><p class="mapping-value"></p></section>
+          <section><h4 class="source-mip-label"></h4><p class="source-mip-value"></p></section>
+          <section><h4 class="target-mip-label"></h4><p class="target-mip-value"></p></section>
+          <section><h4 class="rationale-label"></h4><p class="rationale-value"></p></section>
+          <section class="full-span"><h4 class="source-locator-label"></h4><p class="source-locator-value"></p></section>
+          <section class="full-span"><h4 class="target-locator-label"></h4><p class="target-locator-value"></p></section>
+          <section class="full-span"><h4 class="source-context-label" data-i18n="explorer.sourceContext">English context</h4><p class="source-context-value" lang="en"></p></section>
+          <section class="full-span"><h4 class="target-context-label" data-i18n="explorer.targetContext">Chinese context</h4><p class="target-context-value" lang="zh-Hans"></p></section>
+        </div>
+      </details>
+    </article>
+  </template>
+</body>
+</html>

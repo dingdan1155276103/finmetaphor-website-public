@@ -1,0 +1,14 @@
+{
+  "source_file": "Codebook_V4_Revised.docx",
+  "source_sha256": "1f7f516bea75527add1cc3a59ae9e914439df430030018620fd5b6a51019b533",
+  "title": "A Corpus-based Study of Conceptual Metaphor Translation in Financial News",
+  "paragraph_count": 113,
+  "table_count": 19,
+  "language_modes": [
+    "en",
+    "zh-Hant"
+  ],
+  "status": "researcher_approved_v4",
+  "corpus_version": "V4",
+  "final_entries": 1000
+}

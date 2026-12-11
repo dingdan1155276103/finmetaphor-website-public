@@ -1,0 +1,6018 @@
+{
+  "metadata": {
+    "project_title": "A Corpus-based Study of Conceptual Metaphor Translation in Financial News",
+    "corpus_version": "v4",
+    "corpus_sha256": "f2d578fc9af0d828d1c16d14679468a51e438b517bb8d9a30731152a064f4d0f",
+    "row_count": 1000,
+    "public_projection": true,
+    "included_fields": [
+      "entry_id",
+      "category",
+      "translation_strategy",
+      "human_checked"
+    ],
+    "restricted_fields_omitted": true
+  },
+  "entries": [
+    {
+      "entry_id": "FINAL-0001",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0002",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0003",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0004",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0005",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0006",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0007",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0008",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0009",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0010",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0011",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0012",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0013",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0014",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0015",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0016",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0017",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0018",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0019",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0020",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0021",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0022",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0023",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0024",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0025",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0026",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0027",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0028",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0029",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0030",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0031",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0032",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0033",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0034",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0035",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0036",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0037",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0038",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0039",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0040",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0041",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0042",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0043",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0044",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0045",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0046",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0047",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0048",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0049",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0050",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0051",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0052",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0053",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0054",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0055",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0056",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0057",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0058",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0059",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0060",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0061",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0062",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0063",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0064",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0065",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0066",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0067",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0068",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0069",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0070",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0071",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0072",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0073",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0074",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0075",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0076",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0077",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0078",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0079",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0080",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0081",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0082",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0083",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0084",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0085",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0086",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0087",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0088",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0089",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0090",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0091",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0092",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0093",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0094",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0095",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0096",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0097",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0098",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0099",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0100",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0101",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0102",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0103",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0104",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0105",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0106",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0107",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0108",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0109",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0110",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0111",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0112",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0113",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0114",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0115",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0116",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0117",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0118",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0119",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0120",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0121",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0122",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0123",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0124",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0125",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0126",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0127",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0128",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0129",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0130",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0131",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0132",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0133",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0134",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0135",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0136",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0137",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0138",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0139",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0140",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0141",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0142",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0143",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0144",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0145",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0146",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0147",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0149",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0150",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0151",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0152",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0153",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0154",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0155",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0156",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0157",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0158",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0159",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0160",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0161",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0162",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0163",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0164",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0165",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0166",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0167",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0168",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0169",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0170",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0171",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0172",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0173",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0174",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0175",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0176",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0177",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0178",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0179",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0180",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0181",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0182",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0183",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0184",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0185",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0186",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0187",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0188",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0189",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0190",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0191",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0192",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0193",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0194",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0195",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0196",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0197",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0198",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0199",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0200",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0201",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0202",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0203",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0204",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0205",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0206",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0207",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0208",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0209",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0210",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0211",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0212",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0213",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0214",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0215",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0216",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0217",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0218",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0219",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0220",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0221",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0222",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0223",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0224",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0225",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0226",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0227",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0228",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0229",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0230",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0231",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0232",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0233",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0234",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0235",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0236",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0237",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0238",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0239",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0240",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0241",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0242",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0243",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0244",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0245",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0246",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0247",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0248",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0249",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0250",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0251",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0252",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0253",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0254",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0255",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0256",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0257",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0258",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0259",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0260",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0261",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0262",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0263",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0264",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0265",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0266",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0267",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0268",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0269",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0270",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0271",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0272",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0273",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0274",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0275",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0276",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0277",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0278",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0279",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0280",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0281",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0282",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0283",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0284",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0285",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0286",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0287",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0288",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0289",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0290",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0291",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0292",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0293",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0294",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0295",
+      "category": "M4",
+      "translation_strategy": "T2",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0296",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0297",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0298",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0299",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0300",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0301",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0302",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0303",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0304",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0305",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0306",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0307",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0308",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0309",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0310",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0311",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0312",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0313",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0314",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0315",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0316",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0317",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0318",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0319",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0320",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0321",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0322",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0323",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0324",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0325",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0326",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0327",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0328",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0329",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0330",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0331",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0332",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0333",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0334",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0335",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0336",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0337",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0338",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0339",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0340",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0341",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0342",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0343",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0344",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0345",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0346",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0347",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0348",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0349",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0350",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0351",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0352",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0353",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0354",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0355",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0356",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0357",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0358",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0359",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0360",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0361",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0362",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0363",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0364",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0365",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0366",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0367",
+      "category": "M2",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0368",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0369",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0370",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0371",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0372",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0373",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0374",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0375",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0376",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0377",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0378",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0379",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0380",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0381",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0382",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0383",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0384",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0385",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0386",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0387",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0388",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0389",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0390",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0391",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0392",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0393",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0394",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0395",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0396",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0397",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0398",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0399",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0400",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0401",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0402",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0403",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0404",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0405",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0406",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0407",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0408",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0409",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0410",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0411",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0412",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0413",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0414",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0415",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0416",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0417",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0418",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0419",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0420",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0421",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0422",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0423",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0424",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0425",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0426",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0427",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0428",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0429",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0430",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0431",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0432",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0433",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0434",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0435",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0436",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0437",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0438",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0439",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0440",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0441",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0442",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0443",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0444",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0445",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0446",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0447",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0448",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0449",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0450",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0451",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0452",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0453",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0454",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0455",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0456",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0457",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0458",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0459",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0460",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0461",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0462",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0463",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0464",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0465",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0466",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0467",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0468",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0469",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0470",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0471",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0472",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0473",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0474",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0475",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0476",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0477",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0478",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0479",
+      "category": "M4",
+      "translation_strategy": "T2",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0480",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0481",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0482",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0483",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0484",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0485",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0486",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0487",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0488",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0489",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0490",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0491",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0492",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0493",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0494",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0495",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0496",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0497",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0498",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0499",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0500",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-R0866",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0501",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0502",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0503",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0504",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0505",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0506",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0507",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0508",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0509",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0510",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0511",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0512",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0513",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0514",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0515",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0516",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0517",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0518",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0519",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0520",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0521",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0522",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0523",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0524",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0525",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0526",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0527",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0528",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0529",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0530",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0531",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0532",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0533",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0534",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0535",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0536",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0537",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0538",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0539",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0540",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0541",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0542",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0543",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0544",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0545",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0546",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0547",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0548",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0549",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0550",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0551",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0552",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0553",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0554",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0555",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0556",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0557",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0558",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0559",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0560",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0561",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0562",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0563",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0564",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0565",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0566",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0567",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0568",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0569",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0570",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0571",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0572",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0573",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0574",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0575",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0576",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0577",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0578",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0579",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0580",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0581",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0582",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0583",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0584",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0585",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0586",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0587",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0588",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0589",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0590",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0591",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0592",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0593",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0594",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0595",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0596",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0597",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0598",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0599",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0600",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0601",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0602",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0603",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0604",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0605",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0606",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0607",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0608",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0609",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0610",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0611",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0612",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0613",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0614",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0615",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0616",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0617",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0618",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0619",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0620",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0621",
+      "category": "M5",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0622",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0623",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0624",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0625",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0626",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0627",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0628",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0629",
+      "category": "M4",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0630",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0631",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0632",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0633",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0634",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0635",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0636",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0637",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0638",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0639",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0640",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0641",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0642",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0643",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0644",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0645",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0646",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0647",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0648",
+      "category": "M2",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0649",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0650",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0651",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0652",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0653",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0654",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0655",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0656",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0657",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0658",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0659",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0660",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0661",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0662",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0663",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0664",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0665",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0666",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0667",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0668",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0669",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0670",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0671",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0672",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0673",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0674",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0675",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0676",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0677",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0678",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0679",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0680",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0681",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0682",
+      "category": "M2",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0683",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0684",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0685",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0686",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0687",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0688",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0689",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0690",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0691",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0692",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0693",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0694",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0695",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0696",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0697",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0698",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0699",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0700",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0701",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0702",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0703",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0704",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0705",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0706",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0707",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0708",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0709",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0710",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0711",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0712",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0713",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0714",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0715",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0716",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0717",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0718",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0719",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0720",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0721",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0722",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0723",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0724",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0725",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0726",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0727",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0728",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0729",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0730",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0731",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0732",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0733",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0734",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0735",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0736",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0737",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0738",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0739",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0740",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0741",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0742",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0743",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0744",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0745",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0746",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0747",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0748",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0749",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0750",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0751",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0752",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0753",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0754",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0755",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0756",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0757",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0758",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0759",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0760",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0761",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0762",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0763",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0764",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0765",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0766",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0767",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0768",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0769",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0770",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0771",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0772",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0773",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0774",
+      "category": "M5",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0775",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0776",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0777",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0778",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0779",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0780",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0781",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0782",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0783",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0784",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0785",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0786",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0787",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0788",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0789",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0790",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0791",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0792",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0793",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0794",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0795",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0796",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0797",
+      "category": "M1",
+      "translation_strategy": "T6",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0798",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0799",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0800",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0801",
+      "category": "M5",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0802",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0803",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0804",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0805",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0806",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0807",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0808",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0809",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0810",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0811",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0812",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0813",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0814",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0815",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0816",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0817",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0818",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0819",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0820",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0821",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0822",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0823",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0824",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0825",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0826",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0827",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0828",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0829",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0830",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0831",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0832",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0833",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0834",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0835",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0836",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0837",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0838",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0839",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0840",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0841",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0842",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0843",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0844",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0845",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0846",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0847",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0848",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0849",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0850",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0851",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0852",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0853",
+      "category": "M1",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0854",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0855",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0856",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0857",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0858",
+      "category": "M5",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0859",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0860",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0861",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0862",
+      "category": "M2",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0863",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0864",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0865",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0866",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0867",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0868",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0869",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0870",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0871",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0872",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0873",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0874",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0875",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0876",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0877",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0878",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0879",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0880",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0881",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0882",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0883",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0884",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0885",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0886",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0887",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0888",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0889",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0890",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0891",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0892",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0893",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0894",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0895",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0896",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0897",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0898",
+      "category": "M3",
+      "translation_strategy": "T2",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0899",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0900",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0901",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0902",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0903",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0904",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0905",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0906",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0907",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0908",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0909",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0910",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0911",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0912",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0913",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0914",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0915",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0916",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0917",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0918",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0919",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0920",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0921",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0922",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0923",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0924",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0925",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0926",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0927",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0928",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0929",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0930",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0931",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0932",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0933",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0934",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0935",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0936",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0937",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0938",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0939",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0940",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0941",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0942",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0943",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0944",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0945",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0946",
+      "category": "M3",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0947",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0948",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0949",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0950",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0951",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0952",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0953",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0954",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0955",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0956",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0957",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0958",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0959",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0960",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0961",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0962",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0963",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0964",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0965",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0966",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0967",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0968",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0969",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0970",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0971",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0972",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0973",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0974",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0975",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0976",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0977",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0978",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0979",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0980",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0981",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0982",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-0983",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0984",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0985",
+      "category": "M2",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0986",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0987",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0988",
+      "category": "M4",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0989",
+      "category": "M5",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0990",
+      "category": "M4",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0991",
+      "category": "M3",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0992",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0993",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0994",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0995",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0996",
+      "category": "M2",
+      "translation_strategy": "T5",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0997",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0998",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "no"
+    },
+    {
+      "entry_id": "FINAL-0999",
+      "category": "M1",
+      "translation_strategy": "T5",
+      "human_checked": "yes"
+    },
+    {
+      "entry_id": "FINAL-1000",
+      "category": "M1",
+      "translation_strategy": "T1",
+      "human_checked": "yes"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "project_title": "A Corpus-based Study of Conceptual Metaphor Translation in Financial News",
+  "website_name": "FinMetaphor Corpus",
+  "generated_from": "final_corpus_1000_v4.csv",
+  "corpus_version": "v4",
+  "frozen_at": "2026-12-03T16:08:04.610544+00:00",
+  "corpus_sha256": "f2d578fc9af0d828d1c16d14679468a51e438b517bb8d9a30731152a064f4d0f",
+  "manifest_path": "expansion_v4/finalisation_v4/final_corpus_1000_v4_manifest.json",
+  "row_count": 1000,
+  "v3_entries": 500,
+  "added_entries": 500,
+  "verified_count": 100,
+  "unverified_count": 900,
+  "verification_coverage_percentage": 10.0,
+  "categories": {
+    "M1": 664,
+    "M2": 110,
+    "M3": 97,
+    "M4": 85,
+    "M5": 44
+  },
+  "strategies": {
+    "T1": 729,
+    "T2": 35,
+    "T3": 0,
+    "T4": 0,
+    "T5": 235,
+    "T6": 1
+  },
+  "matrix": {
+    "M1": {
+      "T1": 492,
+      "T2": 11,
+      "T3": 0,
+      "T4": 0,
+      "T5": 160,
+      "T6": 1
+    },
+    "M2": {
+      "T1": 69,
+      "T2": 4,
+      "T3": 0,
+      "T4": 0,
+      "T5": 37,
+      "T6": 0
+    },
+    "M3": {
+      "T1": 71,
+      "T2": 14,
+      "T3": 0,
+      "T4": 0,
+      "T5": 12,
+      "T6": 0
+    },
+    "M4": {
+      "T1": 64,
+      "T2": 3,
+      "T3": 0,
+      "T4": 0,
+      "T5": 18,
+      "T6": 0
+    },
+    "M5": {
+      "T1": 33,
+      "T2": 3,
+      "T3": 0,
+      "T4": 0,
+      "T5": 8,
+      "T6": 0
+    }
+  },
+  "publication_status": "public_aggregate_only_pending_ft_reuse_permission"
+}

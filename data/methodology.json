@@ -1,0 +1,139 @@
+{
+  "seeds": {
+    "preliminary_context": 2026,
+    "pilot": 2027,
+    "final_sampling": 2028,
+    "manual_verification": 2029,
+    "v4_additional_review": 2030
+  },
+  "cleaning": {
+    "original_records": 60473,
+    "cleaned_records": 60361,
+    "eligible_articles": 47442,
+    "duplicates_removed": 111,
+    "html_records_before": 5040,
+    "html_records_after": 0,
+    "unresolved_markers": 789
+  },
+  "pilot": {
+    "queue": 300,
+    "screened": 45,
+    "initially_accepted": 25,
+    "initial_exclusions": 20,
+    "unscreened": 255,
+    "human_reviewed": 25,
+    "retained": 21,
+    "excluded_after_review": 4,
+    "manual_source_verification_completed": 25,
+    "human_checked_yes": 25,
+    "human_checked_no": 0
+  },
+  "rule_based_collection": {
+    "keyword_rules": 50,
+    "retrieval_groups": 5,
+    "documented_inflections": true,
+    "context_window_seed": 2026,
+    "keyword_occurrences": 50318,
+    "prior_inspected_exclusions": 94,
+    "candidate_population": 50224,
+    "screened_candidates": 1153,
+    "accepted": 500,
+    "excluded": 582,
+    "uncertain": 71
+  },
+  "v3_baseline": {
+    "entries": 500,
+    "human_checked_yes": 50,
+    "human_checked_no": 450,
+    "categories": {
+      "M1": 338,
+      "M2": 46,
+      "M3": 47,
+      "M4": 47,
+      "M5": 22
+    },
+    "strategies": {
+      "T1": 354,
+      "T2": 14,
+      "T3": 0,
+      "T4": 0,
+      "T5": 132,
+      "T6": 0
+    },
+    "sha256": "2ed2ad62c19235e9b2126c490e8b5ef129b7f852cd835dbcc4c4e78dd4ba3982"
+  },
+  "contextual_rescreen": {
+    "documented_decisions": 1746,
+    "accepted_decisions": 1000,
+    "excluded_decisions": 746,
+    "continuous_prefix_decisions": 1746,
+    "continuous_prefix_accepted": 1000,
+    "continuous_prefix_excluded": 746,
+    "later_audit_decisions": 0,
+    "replacement_queue_rank": "1745–1746",
+    "replacement_queue_ranks": [
+      1745,
+      1746
+    ],
+    "final_stop_rank": 1746,
+    "eligible_in_continuous_prefix": 1000,
+    "eligible_beyond_stop": 0,
+    "unresolved_after_stop": 48478,
+    "exclusion_reasons": {
+      "domain_irrelevant": 234,
+      "non_metaphorical": 344,
+      "uncertain_metaphor": 52,
+      "metaphor_outside_M1-M5": 55,
+      "uncertain_semantic_alignment": 13,
+      "uncertain_category": 47,
+      "duplicate_annotation_unit": 1
+    }
+  },
+  "verification": {
+    "audit_records": 52,
+    "confirmed_records": 52,
+    "final_corpus_confirmed": 50,
+    "excluded_audit_confirmed": 2,
+    "human_checked_yes": 100,
+    "human_checked_no": 900,
+    "coverage_percentage": 10.0,
+    "pilot_manual_source_verified": 25,
+    "pilot_entries_separate_from_final_100": true,
+    "lineage_approved": 58,
+    "targeted_review_entries": 5,
+    "targeted_review_approved": 5,
+    "targeted_strategy_changes": 4,
+    "targeted_alignment_corrections": 1,
+    "targeted_review_human_checked_yes": 0
+  },
+  "source_documents": {
+    "codebook_version": "V4 researcher-approved",
+    "codebook_source_file": "Codebook_V4_Revised.docx",
+    "codebook_sha256": "1f7f516bea75527add1cc3a59ae9e914439df430030018620fd5b6a51019b533",
+    "annotation_schema_version": "V2.2",
+    "annotation_schema_sha256": "7168a6191e6f95eee395f3555d38ef6c0d59c7ab26e2116a8aa0971d8ae10218"
+  },
+  "v4_final": {
+    "entries": 1000,
+    "added_entries": 500,
+    "categories": {
+      "M1": 664,
+      "M2": 110,
+      "M3": 97,
+      "M4": 85,
+      "M5": 44
+    },
+    "strategies": {
+      "T1": 729,
+      "T2": 35,
+      "T3": 0,
+      "T4": 0,
+      "T5": 235,
+      "T6": 1
+    },
+    "corpus_sha256": "f2d578fc9af0d828d1c16d14679468a51e438b517bb8d9a30731152a064f4d0f",
+    "validation_report": "expansion_v4/finalisation_v4/FINAL_VALIDATION_REPORT.md",
+    "frozen": true
+  },
+  "final_corpus_sha256": "f2d578fc9af0d828d1c16d14679468a51e438b517bb8d9a30731152a064f4d0f"
+}

@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "validated_at": "2026-12-11",
+  "corpus_version": "V4",
+  "corpus_sha256": "f2d578fc9af0d828d1c16d14679468a51e438b517bb8d9a30731152a064f4d0f",
+  "codebook_source": "Codebook_V4_Revised.docx",
+  "codebook_sha256": "1f7f516bea75527add1cc3a59ae9e914439df430030018620fd5b6a51019b533",
+  "entries": 1000,
+  "unique_entry_ids": 1000,
+  "unique_candidate_ids": 1000,
+  "unique_source_spans": 1000,
+  "v3_entries_preserved": 500,
+  "additional_entries": 500,
+  "human_checked_yes": 100,
+  "human_checked_no": 900,
+  "raw_source_audit_records": 52,
+  "historical_lineage_approvals": 58,
+  "final_ids_assigned": true,
+  "category_counts": {
+    "M1": 664,
+    "M2": 110,
+    "M3": 97,
+    "M4": 85,
+    "M5": 44
+  },
+  "strategy_counts": {
+    "T1": 729,
+    "T2": 35,
+    "T3": 0,
+    "T4": 0,
+    "T5": 235,
+    "T6": 1
+  },
+  "rq3_matrix": {
+    "M1": {
+      "T1": 492,
+      "T2": 11,
+      "T3": 0,
+      "T4": 0,
+      "T5": 160,
+      "T6": 1
+    },
+    "M2": {
+      "T1": 69,
+      "T2": 4,
+      "T3": 0,
+      "T4": 0,
+      "T5": 37,
+      "T6": 0
+    },
+    "M3": {
+      "T1": 71,
+      "T2": 14,
+      "T3": 0,
+      "T4": 0,
+      "T5": 12,
+      "T6": 0
+    },
+    "M4": {
+      "T1": 64,
+      "T2": 3,
+      "T3": 0,
+      "T4": 0,
+      "T5": 18,
+      "T6": 0
+    },
+    "M5": {
+      "T1": 33,
+      "T2": 3,
+      "T3": 0,
+      "T4": 0,
+      "T5": 8,
+      "T6": 0
+    }
+  },
+  "filter_tests": {
+    "M1": 664,
+    "M1_T1": 492,
+    "M1_T5": 160,
+    "M2_T5": 37,
+    "M3_T1": 71,
+    "verified_yes": 100,
+    "verified_no": 900,
+    "M4_T2": 3,
+    "T6": 1,
+    "Chinese_search_股价": 47,
+    "zero_result_search": 0
+  },
+  "codebook": {
+    "content_blocks": 132,
+    "tables": 19,
+    "all_translations_present": true,
+    "referenced_final_ids": 23,
+    "referenced_final_ids_missing": 0
+  },
+  "lexical_consistency_adjudication": {
+    "modified_entries": [
+      "FINAL-0520",
+      "FINAL-0568",
+      "FINAL-0728"
+    ],
+    "strategy_changes": 2,
+    "all_six_涨幅_entries_m1_t5": true,
+    "frozen_v3_case_retained": "FINAL-0271",
+    "human_checked_changed": false
+  },
+  "publication_status": "public_aggregate_only_pending_ft_reuse_permission",
+  "single_entry_rationale_repair": {
+    "entry_id": "FINAL-0553",
+    "category": "M1",
+    "translation_strategy": "T1",
+    "human_checked_changed": false,
+    "statistics_unchanged": true
+  }
+}

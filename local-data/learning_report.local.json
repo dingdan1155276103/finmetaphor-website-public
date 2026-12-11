@@ -1,0 +1,743 @@
+{
+  "metadata": {
+    "source_file": "Learning Report.docx",
+    "source_sha256": "eb4aa5c392fb8c198ec58136bfb95fd98c9e2863daaf12e9f47c74fd30023745",
+    "source_paragraph_count": 188,
+    "ai_declaration_source_paragraph_index": 169,
+    "content_language": "en",
+    "content_mode": "redacted_public_release",
+    "learning_report_blocks": 106,
+    "ai_declaration_blocks": 13,
+    "public_redaction": true,
+    "redacted_blocks": 9,
+    "public_note": "Researcher-authored explanatory text, structure, citations and references are retained. Restricted bilingual news examples are redacted."
+  },
+  "learning_report": [
+    {
+      "source_paragraph_index": 0,
+      "kind": "report_title",
+      "level": 2,
+      "text": "A Corpus-based Study of Conceptual Metaphor Translation in Financial News"
+    },
+    {
+      "source_paragraph_index": 1,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Origin"
+    },
+    {
+      "source_paragraph_index": 2,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Metaphorical expressions are deeply rooted in our daily communication. They are used to make abstract and complicated concepts more concrete through embodied experiences or shared cultural knowledge, which might lead to different translation strategies due to the dual nature of metaphors."
+    },
+    {
+      "source_paragraph_index": 4,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In light of this interest, I explored the translation of culturally specific metaphors in Chinese poems during my undergraduate studies. I found that most translators had to choose between fidelity and the accessibility of cultural meanings, based on various considerations such as translation purposes, target audiences, accessibility and so on."
+    },
+    {
+      "source_paragraph_index": 6,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Metaphors exist not only in literary works but also in other genres, so I wanted to further explore metaphor translation in other genres. Unlike literary works, financial news places more emphasis on accuracy, accessibility and efficiency. However, it also contains a large number of metaphors to indicate changes in prices and economic conditions, which sparked my interest in metaphor translation in financial news."
+    },
+    {
+      "source_paragraph_index": 8,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "After learning about AI-assisted translation, I hoped to combine conventional metaphor studies with corpus analysis, AI-assisted annotation and interactive visualisations so that I can explore metaphor translation features in a larger-scale authentic bilingual corpus."
+    },
+    {
+      "source_paragraph_index": 10,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Background"
+    },
+    {
+      "source_paragraph_index": 11,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Conventionally, metaphors are usually considered as rhetorical devices. However, Lakoff and Johnson (1980) provided another point of view. They suggest that metaphor is not only a linguistic phenomenon but also a cognitive mechanism through which people leverage their experiences to understand abstract concepts. It involves a mapping from the source domain, which is generally more concrete, to the target domain, which is generally more abstract. For example, the expression “Prices rise” reflects the conceptual metaphor “More is up”, in which physical upward movement is used to understand an increase in prices."
+    },
+    {
+      "source_paragraph_index": 13,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Conceptual metaphors are closely related to our shared experiences, including cultural and embodied experiences. One example of their application is financial news, which involves numerous complex and abstract concepts, such as market changes, financial crises, business competition and economic development. Thus, conceptual metaphors are widely used to help readers understand these concepts through bodily experiences or concrete scenarios. In this process, different source domains, such as spatial movement, journey, health, war and natural phenomena, may be used to conceptualise different financial phenomena."
+    },
+    {
+      "source_paragraph_index": 15,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Although Conceptual Metaphor Theory provides a theoretical framework for understanding the cognitive mechanism of metaphors, how to systematically identify metaphorical expressions remains a challenge. The Metaphor Identification Procedure (MIP) proposed by the Pragglejaz Group (2007) provides a possible solution. It compares the contextual meaning of a lexical unit with its more basic contemporary meaning. If the two meanings differ but the contextual meaning can be understood through comparison with the basic meaning, the lexical unit is identified as metaphorical."
+    },
+    {
+      "source_paragraph_index": 17,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Meanwhile, in intercultural communication, due to differences in linguistic habits, cultural backgrounds and communicative purposes, it might be difficult to find corresponding metaphorical images in the target language. Therefore, translators may adopt different strategies to address these differences."
+    },
+    {
+      "source_paragraph_index": 19,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Newmark (1988) proposed seven metaphor translation procedures to deal with such difficulties. Based on Newmark’s (1988) metaphor translation framework, this study adopts six operational categories of translation strategies, including metaphor retention, metaphor substitution, conversion to simile, metaphor or simile with explication, demetaphorisation and deletion."
+    },
+    {
+      "source_paragraph_index": 21,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Gap"
+    },
+    {
+      "source_paragraph_index": 22,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Previous studies have discussed conceptual metaphors and their translation in financial texts, which usually involve metaphor identification, classification, cognitive functions and translation strategies. They provide theoretical and empirical foundations for understanding metaphor translation across languages. However, there is still room for further development of research methods in this field. Through a bibliometric analysis of 44 relevant publications, Wang (2026) indicated that existing research mainly focuses on descriptive analysis of translation strategies, showing the significance of diversification in research approaches."
+    },
+    {
+      "source_paragraph_index": 24,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Besides, most previous research has focused on the overall distribution of metaphor translation strategies, lacking a more detailed analysis of differences in strategy distributions across different metaphor types."
+    },
+    {
+      "source_paragraph_index": 26,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Questions"
+    },
+    {
+      "source_paragraph_index": 27,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Based on the research gaps identified above, this study focuses on three research questions:"
+    },
+    {
+      "source_paragraph_index": 28,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "RQ1: What types of conceptual metaphors occur in the selected financial news corpus, and how are they distributed?"
+    },
+    {
+      "source_paragraph_index": 29,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "RQ2: What translation strategies are used to render these metaphors into Chinese?"
+    },
+    {
+      "source_paragraph_index": 30,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "RQ3: How do translation strategies vary across different metaphor types?"
+    },
+    {
+      "source_paragraph_index": 32,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "To answer the three research questions above, this research will integrate corpus-based quantitative analysis with AI-assisted annotation, using 1,000 English–Chinese bilingual metaphor examples in the financial news database."
+    },
+    {
+      "source_paragraph_index": 34,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Method"
+    },
+    {
+      "source_paragraph_index": 35,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "5.1 Data Source and Processing"
+    },
+    {
+      "source_paragraph_index": 36,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Firstly, the research used the corpus from the English–Chinese parallel financial news database on Zenodo, which contained 60,473 entries with details about their sources."
+    },
+    {
+      "source_paragraph_index": 38,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "However, some noticeable issues should first be addressed before processing the data, such as unnecessary whitespace, duplicate records and inconsistent numbers of English and Chinese paragraphs. Thus, the data were cleaned and filtered using Python to improve their quality. After cleaning and filtering, 47,442 entries were retained."
+    },
+    {
+      "source_paragraph_index": 40,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "5.2 Keyword Retrieval"
+    },
+    {
+      "source_paragraph_index": 41,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "The next step was retrieving candidate occurrences of the five types of metaphors. Given the large size of the original dataset, this study adopted a keyword-based retrieval approach to improve the efficiency of metaphor identification. Based on the five predefined metaphor types, ten representative keywords were selected for each type. After determining the 50 keywords, Python was utilised to search for these keywords and their variations. The process used case-insensitive and whole-word matching to avoid incorrectly identifying parts of other words as keywords."
+    },
+    {
+      "source_paragraph_index": 42,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Through keyword searching, a total of 50,318 candidate occurrences were initially identified. However, those candidates still needed to be further verified since the presence of keywords does not necessarily indicate the presence of metaphors."
+    },
+    {
+      "source_paragraph_index": 44,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "5.3 Codebook Development and Pilot Study"
+    },
+    {
+      "source_paragraph_index": 45,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "After acquiring enough data, the following step was developing a codebook and conducting a pilot study based on it. According to Lakoff and Johnson’s (1980) conceptual metaphor theory and Newmark’s (1988) metaphor translation procedures, this study developed a classification system consisting of five metaphor types, including vertical orientation, journey, health and life, war and combat, and natural phenomena, and six translation strategies, which are metaphor retention, metaphor substitution, conversion to simile, metaphor or simile with explication, demetaphorisation and deletion. Each category is clearly defined in the codebook with a name, a definition, a theoretical basis, decision rules, positive examples, negative examples and boundary cases to standardise the subsequent screening process. Considering the similarities between two of Newmark’s original metaphor translation procedures, the two original categories, which are the translation of a metaphor into a simile plus sense and the retention of the same metaphor combined with sense, were merged into one, Metaphor or Simile with Explication."
+    },
+    {
+      "source_paragraph_index": 47,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Before formal corpus collection, this study conducted a pilot study using a fixed random seed of 2027 to examine the applicability of the initial codebook. Five entries meeting the preliminary inclusion criteria for each metaphor type were initially selected to ensure a balanced distribution across all five metaphor types. Then, the 25 AI-annotated entries were manually verified. Five aspects were taken into consideration in this process, including metaphor identification, financial relevance, metaphor classification, bilingual alignment and translation strategy classification. After manual verification, 21 pilot entries were retained. Meanwhile, several issues requiring further clarification were identified, such as the overlap between different metaphor types, the identification of conventional metaphors and the boundaries between different translation strategies."
+    },
+    {
+      "source_paragraph_index": 49,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "5.4 Random Sampling"
+    },
+    {
+      "source_paragraph_index": 50,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Before formal sampling, this study excluded 94 previously examined candidates to avoid the influence of previous inspection. In formal sampling, all candidate occurrences were randomly ordered using Python with a fixed random seed of 2028 to ensure the reproducibility of the sampling process. The study adopted sampling without replacement and sequentially screened candidates according to the predetermined randomised queue. The whole process was different from the pilot annotation. It did not impose quotas on metaphor types or translation strategies to avoid artificially influencing their distributions. By the end of the screening process, a total of 1,746 candidates had been screened, with 1,000 included and 746 excluded. To ensure the transparency and traceability of the entire process, all inclusion and exclusion decisions were documented."
+    },
+    {
+      "source_paragraph_index": 52,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "5.5 AI-assisted Annotation"
+    },
+    {
+      "source_paragraph_index": 53,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Considering the large size of the candidate pool, manual screening requires massive amounts of time and effort. Thus, the research introduced large language model to assist corpus screening and annotation. In the process, AI followed predefined codebook to conduct annotation below:"
+    },
+    {
+      "source_paragraph_index": 54,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "1. Determine whether the lexical unit is metaphorical by comparing its basic meaning with its contextual meaning."
+    },
+    {
+      "source_paragraph_index": 55,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "2. Determine whether the metaphorical expression is relevant to financial or business activities."
+    },
+    {
+      "source_paragraph_index": 56,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "3. Identify the metaphor type (M1–M5) based on the conceptual mapping and the codebook."
+    },
+    {
+      "source_paragraph_index": 57,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "4. Identify the target expression corresponding to the English metaphorical expression in the Chinese context."
+    },
+    {
+      "source_paragraph_index": 58,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "5. Analyse the basic meaning, contextual meaning and metaphoricity of the Chinese expression."
+    },
+    {
+      "source_paragraph_index": 59,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "6. Compare the metaphorical images and contextual meanings of the source and target expressions to determine the translation strategy (T1–T6)."
+    },
+    {
+      "source_paragraph_index": 60,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "7. Record the coding rationale, original texts, article information and locations of the expressions."
+    },
+    {
+      "source_paragraph_index": 61,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In this way, all the candidates corpus were ananlyzed based on one standard. Any ambiguous case was marked as uncertain for further manual verification. These procedures aim to ensure both the annotation results and the corresponding justification should be clearly documented for further manual examination."
+    },
+    {
+      "source_paragraph_index": 63,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Manual Verification and Quality Control"
+    },
+    {
+      "source_paragraph_index": 64,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Since AI-assisted annotation might have mistakes, a two-stage random sampling was conducted for further manual verification. The verification mainly focuses on two aspects, which are linguistic annotation verification and source data verification."
+    },
+    {
+      "source_paragraph_index": 66,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In the first stage, 50 entries were randomly selected from the initial 500 entries through fixed random seed of 2029. In the second stage, another 50 entries were randomly selected using fixed random seed of 2030 from the additional 500 entries. Then, the researcher conducted manual verification based on the two aspects mentioned above."
+    },
+    {
+      "source_paragraph_index": 68,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Finally, the corpus contained 1,000 eligible entries, with 100 verified by the researcher and marked as human_checked = yes. The remaining 900 entries were marked as human_checked = no."
+    },
+    {
+      "source_paragraph_index": 70,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Website Development and Testing"
+    },
+    {
+      "source_paragraph_index": 71,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "After finishing data collection, annotation and quality examination, the final step was developing the website. Firstly, the data was converted from CSV into JSON format. Then, an interactive website was developed using HTML, CSS and JavaScript. The website supports language switching between English and Chinese. Besides, it connects the statistical outcomes, authentic examples and visualized diagrams."
+    },
+    {
+      "source_paragraph_index": 73,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Through Corpus Explorer, the users can not only check the bilingual expressions but also further filter the corpus based on different research focuses, such as metaphor types, translation strategies and manual verification status. Every corpus is comprehensively recorded, with its bilingual texts, coding rationales and source information."
+    },
+    {
+      "source_paragraph_index": 75,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Furthermore, various of diagrams are presented to visualize the research outcomes. For example, the bar chart demonstrates, the distribution of different metaphor types while the horizontal distribution chart shows the overall distribution of six translation strategies. Moreover, Sankey Diagram and Heatmap are used to further illustrate the relationship between metaphor types and translation strategies. Meanwhile, Bilingual Keyword in Context shows the corresponding context, helping with contextual analysis. It is noticeable that the functions on the website are interconnected, which means the users can further explore the corresponding examples by clicking a certain type in the diagram. It allows the transformation from a macro aspect to a micro one. Additionally, the overall and filtered modes enable the users to analyse both the entire corpus and specific subsets."
+    },
+    {
+      "source_paragraph_index": 77,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "The website was tested by manually checking all its functions and the alignment of 50 entries."
+    },
+    {
+      "source_paragraph_index": 79,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Analysis"
+    },
+    {
+      "source_paragraph_index": 80,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "6.1 Distribution of Conceptual Metaphors"
+    },
+    {
+      "source_paragraph_index": 81,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "As shown in the Metaphor Type Distribution bar chart, vertical orientation metaphors dominated among all five metaphor types, accounting for 66.4% of the total. They were followed by journey metaphors at 11.0%, health and life metaphors at 9.7%, war and combat metaphors at 8.5%, and natural phenomena metaphors at 4.4%."
+    },
+    {
+      "source_paragraph_index": 83,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "The number of vertical orientation metaphors exceeded the total number of the other four metaphor types. It suggests that vertical orientation metaphors are the most commonly used metaphorical expressions within the selected corpus, often involving words such as “rise”, “fall”, “climb” and “peak” to describe changes in prices, revenue, profits and market performance. Here are some relevant representative examples:"
+    },
+    {
+      "source_paragraph_index": 85,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 87,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In this example, the word “peaks” refers to high market levels rather than the actual height of mountains. It reflects the conceptual mapping “high value is up”. Through the metaphorical expressions, abstract market values are understood in terms of a more concrete spatial height."
+    },
+    {
+      "source_paragraph_index": 89,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Other metaphor types are used to describe economic activities from different perspectives. For example, journey metaphors conceptualise economic development as movement along a path."
+    },
+    {
+      "source_paragraph_index": 90,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 92,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In this example, economic deterioration is conceptualised as movement towards an undesirable destination. Different from those orientation metaphors mainly describing changes in quantity or value, this expression emphasises movement towards a particular economic state."
+    },
+    {
+      "source_paragraph_index": 94,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Despite their relatively low frequencies, the other four categories still demonstrate the diversity of conceptual metaphors in the selected financial news corpus."
+    },
+    {
+      "source_paragraph_index": 96,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "6.2 Distribution of Translation Strategies"
+    },
+    {
+      "source_paragraph_index": 97,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "According to the Translation Strategy Distribution chart, metaphor retention was the most frequently used metaphor translation strategy, accounting for 72.9%. It was followed by demetaphorisation at 23.5%, while metaphor substitution accounted for only 3.5%. Metaphor deletion occurred only once, while conversion to simile and metaphor or simile with explication were not observed."
+    },
+    {
+      "source_paragraph_index": 99,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "As a result, it can be found that metaphor retention and demetaphorisation together accounted for 96.4% of the total. It suggests that metaphor translation in the selected financial news corpus mainly relied on these two strategies."
+    },
+    {
+      "source_paragraph_index": 101,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Compared with Lei's (2011) study on the distribution of metaphor translation strategies in literary works, the proportion of metaphor retention in the financial news corpus was considerably higher at 72.9%, compared with 39.6% in the literary corpus. Moreover, all six translation strategies were observed in the literary translation study, while only four were identified in the present study, with metaphor deletion occurring only once. These findings demonstrate that metaphor translation in the literary work might show greater diversity in strategy use."
+    },
+    {
+      "source_paragraph_index": 103,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "However, considering the differences in sample size, translation direction and classification criteria between the two studies, further research is still required to determine whether such differences can be attributed to text types."
+    },
+    {
+      "source_paragraph_index": 105,
+      "kind": "subsection_heading",
+      "level": 3,
+      "text": "6.3 Translation Strategies across Metaphor Types"
+    },
+    {
+      "source_paragraph_index": 106,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "To further analyse the relationship between metaphor types and translation strategies, this study also utilised a Sankey diagram and a Category–Strategy Heatmap to demonstrate the distribution of translation strategies within each metaphor type."
+    },
+    {
+      "source_paragraph_index": 108,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "As shown in the charts on the website, metaphor retention dominated across all five metaphor types, with war and combat metaphors having the highest proportion of metaphor retention at 75.3%. Besides, health and life metaphors had the highest proportion of metaphor substitution, at 14.4%. Here are some relevant representative examples:"
+    },
+    {
+      "source_paragraph_index": 110,
+      "kind": "bilingual_example",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 112,
+      "kind": "bilingual_example",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 114,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In this example the word “battle” originally refers to wars and combat in a military context. However, it actually indicates the business competition under the circumstances of the source text. In the target text, this mapping is preserved by translating “battle” as “大战”, demonstrating a shared understanding of the similarity in both English and Chinese."
+    },
+    {
+      "source_paragraph_index": 116,
+      "kind": "bilingual_example",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 117,
+      "kind": "bilingual_example",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 119,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In this example, the source expression describes an improvement in oil demand through the concept of a living organism recovering its health, while the target expression conveys the corresponding economic change through upward spatial movement. Although the two expressions share a similar contextual meaning, different metaphorical images are adopted. Therefore, this example was classified as metaphor substitution."
+    },
+    {
+      "source_paragraph_index": 121,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Furthermore, journey metaphors had the highest proportion of demetaphorisation, accounting for 33.6% within this category. For instance,"
+    },
+    {
+      "source_paragraph_index": 122,
+      "kind": "bilingual_example",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 123,
+      "kind": "bilingual_example",
+      "level": 0,
+      "text": "[Restricted bilingual news example omitted from the public build. The complete researcher-authored report remains available in the private instructor repository.]"
+    },
+    {
+      "source_paragraph_index": 125,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In this example, the phrase “took steps” was translated as “采取措施”. The word “steps” in the source text conceptualize the policy actions as physical movement in a journey. However, in the Chinese translation, it was expressed through its contextual meaning “采取措施” without retaining the metaphorical image. One possible explanation for demetaphorisation is its contribution to the accuracy and efficiency of information transmission comparing the original metaphorical expressions."
+    },
+    {
+      "source_paragraph_index": 127,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Meanwhile, it is worth noting that they also had the lowest proportion of metaphor retention at 62.7% among all five metaphor types, showing that journey metaphors were more frequently rendered through non-metaphorical expressions than the other metaphor types in the selected corpus."
+    },
+    {
+      "source_paragraph_index": 129,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Overall, although metaphor retention was the dominant strategy across all five metaphor types, differences were observed in the use of metaphor substitution and demetaphorisation."
+    },
+    {
+      "source_paragraph_index": 131,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Conclusion"
+    },
+    {
+      "source_paragraph_index": 132,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Based on an English–Chinese parallel corpus of financial news, this study analysed 1,000 metaphor instances selected through randomised sampling and their corresponding translations. It adopted Lakoff and Johnson's (1980) Conceptual Metaphor Theory, the Pragglejaz Group's (2007) Metaphor Identification Procedure and Newmark's (1988) metaphor translation framework."
+    },
+    {
+      "source_paragraph_index": 134,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "This study has several major findings. Firstly, vertical orientation metaphors accounted for the largest proportion of metaphors in the selected corpus. One possible explanation is that orientational metaphors are deeply rooted in human physical experiences (Lakoff & Johnson, 1980). Moreover, financial news frequently involves descriptions of changes in numerical values, such as prices, revenue and profits. These quantitative changes can be understood through spatial movement, particularly upward and downward movement. This is consistent with Charteris-Black and Ennis's (2001) observation that market movements are commonly conceptualised as physical movements in financial reporting."
+    },
+    {
+      "source_paragraph_index": 136,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Secondly, metaphor retention was the most frequently adopted translation strategy. However, it is noticeable that the distribution of translation strategies varied across metaphor types. Health and life metaphors had the highest proportion of metaphor substitution , while journey metaphors had the highest proportion of demetaphorisation . The high proportion of metaphor substitution in health and life metaphors suggests that although the original metaphorical image may not always be retained, metaphorical expressions are still frequently adopted to convey the corresponding economic meaning. Meanwhile, according to Schäffner (2004), linguistic and cultural differences may influence the transfer of metaphors between languages. Shared conceptual mappings may facilitate metaphor retention, while differences in metaphorical expressions and cultural associations may lead to metaphor substitution or demetaphorisation. However, further research is needed to determine the specific reasons behind the differences observed across metaphor types in this study."
+    },
+    {
+      "source_paragraph_index": 138,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In addition, compared with Lei's (2011) study on metaphor translation in literary texts, the present study revealed less diversity in the distribution of translation strategies. One possible explanation is the different communicative purposes of the two text types. Literary translation may involve greater consideration of aesthetic effects and cultural values, while financial news translation may place greater emphasis on clarity, accuracy and efficiency in information delivery. Nevertheless, differences in translation direction, corpus size and classification criteria should also be taken into consideration."
+    },
+    {
+      "source_paragraph_index": 140,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Limitations"
+    },
+    {
+      "source_paragraph_index": 141,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "However, this study still has several limitations. Firstly, since keyword retrieval was based on a predefined keyword list, other metaphorical expressions may have been overlooked. Meanwhile, the selection and different frequencies of those keywords might lead to influence on the distributions on metaphor types and translation strategies. Secondly, the corpus was collected from a single financial news source, which may limit the representativeness of the findings. Additionally, with only 10% of the final corpus undergoing full manual verification and no independent second annotator involved, some annotation results may still be affected by AI errors and subjective judgement."
+    },
+    {
+      "source_paragraph_index": 143,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Furthermore, the comparison of metaphor strategy diversity between literary works and financial news was based on descriptive analysis. Considering the differences in sample sizes and research methods, further research is required to determine its statistical significance."
+    },
+    {
+      "source_paragraph_index": 145,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "Reflection"
+    },
+    {
+      "source_paragraph_index": 146,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "The final project serves as a valuable opportunity to further extend my previous metaphor translation research from literary works to financial news. The differences in strategy distributions between the two genres suggest various possible explanations, indicating a direction for further research."
+    },
+    {
+      "source_paragraph_index": 148,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "One significant difference in this research is the application of AI in translation studies. It helps in those time-consuming and technical aspects, such as large-scale data processing, programming, corpus screening and website development."
+    },
+    {
+      "source_paragraph_index": 150,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "However, I also noticed some limitations of AI in the research process. One significant issue is the lack of reliability. Despite its efficiency, I found that the automatic annotation depended heavily on keyword matching and predefined rules. It might ignore the contextual influence on the actual meaning, resulting in the inclusion of some ineligible expressions and the exclusion of some eligible ones. After noticing this issue, I revised the analysis and screening process based on the contexts. The experience made me realise that the researcher should focus not only on the AI-generated results but also on how AI obtains them."
+    },
+    {
+      "source_paragraph_index": 152,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Moreover, it also indicates the significance of more comprehensive manual verification to help identify potential issues and improve the methodology. In the process of manual verification, I found that making judgements based merely on the source text is not enough. For example, when the word “recovery” is translated as “回升”, it might be annotated as demetaphorisation. However, the translation “回升” actually also contains a metaphorical meaning by using upward movement to indicate the concept of “more”. This made me realise the equal importance of conducting a comprehensive analysis of the target text."
+    },
+    {
+      "source_paragraph_index": 154,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "The experience provides some insights for future research. Firstly, AI's annotation ability should be tested more comprehensively before large-scale annotation. In this process, not only the feasibility of AI-assisted annotation but also the analytical criteria should be tested. Besides, manual verification should be conducted in batches rather than after completing all the annotations. It can help identify systematic mistakes and enable timely revisions at an early stage, avoiding complicated revisions later."
+    },
+    {
+      "source_paragraph_index": 156,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "Overall, this research has allowed me to learn more comprehensively about the application of AI in translation studies. It can do far more than generate translations, including processing corpus data, conducting linguistic analysis, programming and visualising research outcomes. However, despite its efficiency, manual verification by the researcher is still necessary. Besides, more rigorous AI-assisted research procedures should be developed to improve research quality."
+    },
+    {
+      "source_paragraph_index": 158,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "References"
+    },
+    {
+      "source_paragraph_index": 159,
+      "kind": "reference",
+      "level": 0,
+      "text": "Charteris-Black, J., & Ennis, T. (2001). A comparative study of metaphor in Spanish and English financial reporting. English for Specific Purposes, 20(3), 249–266. https://doi.org/10.1016/S0889-4906(00)00009-0"
+    },
+    {
+      "source_paragraph_index": 160,
+      "kind": "reference",
+      "level": 0,
+      "text": "Lakoff, G., & Johnson, M. (1980). Metaphors we live by. University of Chicago Press."
+    },
+    {
+      "source_paragraph_index": 161,
+      "kind": "reference",
+      "level": 0,
+      "text": "Lei, Y. (2011). Metaphors in Chinese literary translation: A case study of Fortress Besieged [Master’s thesis, University of Macau]. https://library.um.edu.mo/etheses/b25255290_ft.pdf"
+    },
+    {
+      "source_paragraph_index": 162,
+      "kind": "reference",
+      "level": 0,
+      "text": "Newmark, P. (1988). Approaches to translation. Prentice Hall."
+    },
+    {
+      "source_paragraph_index": 163,
+      "kind": "reference",
+      "level": 0,
+      "text": "Pragglejaz Group. (2007). MIP: A method for identifying metaphorically used words in discourse. Metaphor and Symbol, 22(1), 1–39. https://doi.org/10.1080/10926480709336752"
+    },
+    {
+      "source_paragraph_index": 164,
+      "kind": "reference",
+      "level": 0,
+      "text": "Schäffner, C. (2004). Metaphor and translation: Some implications of a cognitive approach. Journal of Pragmatics, 36(7), 1253–1269. https://doi.org/10.1016/j.pragma.2003.10.012"
+    },
+    {
+      "source_paragraph_index": 165,
+      "kind": "reference",
+      "level": 0,
+      "text": "Turenne, N. (2021). Financial news dataset for text mining (Version 2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5591908"
+    },
+    {
+      "source_paragraph_index": 166,
+      "kind": "reference",
+      "level": 0,
+      "text": "Wang, X. (2026). A bibliometric mapping of metaphor research in Chinese business translation: Trends, gaps, and methodological insights. Linguaculture, 17(1), 124–151. https://doi.org/10.47743/lincu-2026-1-0449"
+    }
+  ],
+  "ai_declaration": [
+    {
+      "source_paragraph_index": 170,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "1. AI Tools and Their Applications"
+    },
+    {
+      "source_paragraph_index": 171,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In this project, I mainly used ChatGPT and Codex integrated with the DeepSeek model. ChatGPT was primarily used to assist in developing the research design and evaluating the feasibility of the proposed research methods. Furthermore, in the process of programming, I used ChatGPT to explain some confusing answers from Codex and examine whether my instructions are workable. In addition, I used it to proofread my learning report for grammatical errors. As for Codex, it was mainly used for programming tasks, including data cleaning, keyword searching, random sampling, automated data validation, statistical processing, and website development. Besides, Codex helped generate the initial structure of the codebook so that I could complete with detailed content later according to the research requirements. Moreover, Codex was instructed to screen and annotate the corpus data according to the predefined classification and annotation criteria."
+    },
+    {
+      "source_paragraph_index": 173,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "2. Research Process and My Contributions"
+    },
+    {
+      "source_paragraph_index": 174,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "In the initial stage of the research, my tasks mainly focused on determining the research topic and searching for suitable data sources. After establishing a clear research direction and identifying sufficient data for the study, I formulated the research questions and determined the theoretical framework and methodology. I then presented these elements to ChatGPT to evaluate the feasibility of my initial research design."
+    },
+    {
+      "source_paragraph_index": 176,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "After confirming its feasibility, I provided Codex with the CSV file downloaded from the website and instructed it to perform data cleaning and sampling. After obtaining sufficient samples and the initial structure of the codebook, I began to revise and complete the codebook by providing detailed information, such as positive and negative examples for each metaphor type and translation strategy, documenting boundary cases encountered during the research and clarifying relevant definitions and annotation rules. Additionally, I was responsible for making final decisions on ambiguous cases, manually verifying the annotated samples, and testing the website's functionality after its development. Finally, I completed the learning report script by explaining the details of the research and analyzing the results in the corpus."
+    },
+    {
+      "source_paragraph_index": 178,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "3. Example of an Effective Prompt"
+    },
+    {
+      "source_paragraph_index": 179,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "The following is an excerpt from an actual prompt I used to instruct Codex to address inconsistencies in the sampling process:"
+    },
+    {
+      "source_paragraph_index": 180,
+      "kind": "prompt_excerpt",
+      "level": 0,
+      "text": "Audit all historical researcher-approved exclusions, including the original pilot exclusions, earlier manual review exclusions, V3 final review exclusions, and V4 approved exclusions."
+    },
+    {
+      "source_paragraph_index": 181,
+      "kind": "prompt_excerpt",
+      "level": 0,
+      "text": "Verify that none of these excluded candidates has been unintentionally reintroduced into V4."
+    },
+    {
+      "source_paragraph_index": 182,
+      "kind": "prompt_excerpt",
+      "level": 0,
+      "text": "Also verify that all 500 frozen V3 entries remain preserved with their approved annotations."
+    },
+    {
+      "source_paragraph_index": 183,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "This prompt aims to identify inconsistencies in the sampling history and maintain consistency with previous researcher-approved decisions. From my perspective, its effectiveness lies in explicitly specifying all stages at which candidates might have been excluded to ensure the comprehensiveness of the audit, while clearly outlining the specific verification requirements to minimise ambiguity."
+    },
+    {
+      "source_paragraph_index": 185,
+      "kind": "section_heading",
+      "level": 2,
+      "text": "4. AI Errors and Human Verification"
+    },
+    {
+      "source_paragraph_index": 186,
+      "kind": "paragraph",
+      "level": 0,
+      "text": "[Restricted corpus-example sentence omitted from the public build. The full AI Declaration remains available in the private instructor repository.]"
+    }
+  ],
+  "references": [
+    "Charteris-Black, J., & Ennis, T. (2001). A comparative study of metaphor in Spanish and English financial reporting. English for Specific Purposes, 20(3), 249–266. https://doi.org/10.1016/S0889-4906(00)00009-0",
+    "Lakoff, G., & Johnson, M. (1980). Metaphors we live by. University of Chicago Press.",
+    "Lei, Y. (2011). Metaphors in Chinese literary translation: A case study of Fortress Besieged [Master’s thesis, University of Macau]. https://library.um.edu.mo/etheses/b25255290_ft.pdf",
+    "Newmark, P. (1988). Approaches to translation. Prentice Hall.",
+    "Pragglejaz Group. (2007). MIP: A method for identifying metaphorically used words in discourse. Metaphor and Symbol, 22(1), 1–39. https://doi.org/10.1080/10926480709336752",
+    "Schäffner, C. (2004). Metaphor and translation: Some implications of a cognitive approach. Journal of Pragmatics, 36(7), 1253–1269. https://doi.org/10.1016/j.pragma.2003.10.012",
+    "Turenne, N. (2021). Financial news dataset for text mining (Version 2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5591908",
+    "Wang, X. (2026). A bibliometric mapping of metaphor research in Chinese business translation: Trends, gaps, and methodological insights. Linguaculture, 17(1), 124–151. https://doi.org/10.47743/lincu-2026-1-0449"
+  ]
+}

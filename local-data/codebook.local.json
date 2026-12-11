@@ -1,0 +1,2405 @@
+{
+  "metadata": {
+    "source_file": "Codebook_V4_Revised.docx",
+    "source_sha256": "1f7f516bea75527add1cc3a59ae9e914439df430030018620fd5b6a51019b533",
+    "title": "A Corpus-based Study of Conceptual Metaphor Translation in Financial News",
+    "paragraph_count": 113,
+    "table_count": 19,
+    "language_modes": [
+      "en",
+      "zh-Hant"
+    ],
+    "status": "researcher_approved_v4",
+    "corpus_version": "V4",
+    "final_entries": 1000,
+    "public_redaction": true,
+    "authentic_examples_redacted": true,
+    "public_note": "Definitions, decision rules and aggregate statistics are retained. Authentic example cells and source-linked boundary-case evidence are redacted."
+  },
+  "items": [
+    {
+      "id": "p0",
+      "kind": "title",
+      "level": 1,
+      "style": "1",
+      "en": "A Corpus-based Study of Conceptual Metaphor Translation in Financial News",
+      "zh-Hant": "財經新聞概念隱喻翻譯的語料庫研究"
+    },
+    {
+      "id": "p1",
+      "kind": "heading",
+      "level": 2,
+      "style": "FirstParagraph",
+      "en": "1. Theoretical frameworks",
+      "zh-Hant": "1. 理論框架"
+    },
+    {
+      "id": "p2",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "The study draws on:",
+      "zh-Hant": "本研究採用："
+    },
+    {
+      "id": "p3",
+      "kind": "body",
+      "level": 0,
+      "style": "Compact",
+      "en": "Lakoff and Johnson (1980): Conceptual Metaphor Theory.",
+      "zh-Hant": "Lakoff 與 Johnson（1980）：概念隱喻理論。"
+    },
+    {
+      "id": "p4",
+      "kind": "body",
+      "level": 0,
+      "style": "Compact",
+      "en": "Pragglejaz Group (2007): the Metaphor Identification Procedure (MIP).",
+      "zh-Hant": "Pragglejaz Group（2007）：隱喻辨識程序（MIP）。"
+    },
+    {
+      "id": "p5",
+      "kind": "body",
+      "level": 0,
+      "style": "Compact",
+      "en": "Newmark (1988): metaphor translation procedures.",
+      "zh-Hant": "Newmark（1988）：隱喻翻譯程序。"
+    },
+    {
+      "id": "p6",
+      "kind": "heading",
+      "level": 2,
+      "style": "a0",
+      "en": "2. Annotation Unit and Standards",
+      "zh-Hant": "2. 標註單位與標準"
+    },
+    {
+      "id": "p7",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "In this research, every annotation row contains only one complete metaphorical expression and its corresponding Chinese translation. If a sentence contains multiple separate metaphorical expressions, each of them will be recorded and analysed independently. For metaphorical expressions involving compound words or multi-word lexical units, their metaphorical meaning will be evaluated based on the complete expression rather than merely on the meaning of an individual word. If it is difficult to determine whether an expression is metaphorical or which metaphor category it belongs to, it will be marked as uncertain rather than being forcibly classified. Through this approach, a consistent annotation standard can be established to avoid duplicate entries and incorrect classification, further improving the consistency and reliability of the research.",
+      "zh-Hant": "本研究每個標註列只包含一個完整的隱喻表達及其對應的中文翻譯。若一句話包含多個彼此獨立的隱喻表達，每個表達均分開記錄與分析。對於涉及複合詞或多詞詞彙單位的隱喻表達，其隱喻意義應依完整表達評估，而非僅依單一詞語的意義。若難以判定某表達是否為隱喻，或應歸入哪一個隱喻類別，則標為不確定，而不強行分類。透過此方法建立一致的標註標準，以避免重複記錄與錯誤分類，進一步提升研究的一致性與可靠性。"
+    },
+    {
+      "id": "p8",
+      "kind": "heading",
+      "level": 2,
+      "style": "a0",
+      "en": "3. Metaphor identification",
+      "zh-Hant": "3. 隱喻辨識"
+    },
+    {
+      "id": "p9",
+      "kind": "heading",
+      "level": 3,
+      "style": "a0",
+      "en": "3.1 Adapted Metaphor Identification Procedure (MIP)",
+      "zh-Hant": "3.1 改編的隱喻辨識程序（MIP）"
+    },
+    {
+      "id": "p10",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "This research adopts the Metaphor Identification Procedure (MIP) proposed by Pragglejaz Group (2007) and Lakoff and Johnson’s (1980) Conceptual Metaphor Theory to assist in evaluating whether each lexical unit is used metaphorically.",
+      "zh-Hant": "本研究採用 Pragglejaz Group（2007）提出的隱喻辨識程序（MIP），並結合 Lakoff 與 Johnson（1980）的概念隱喻理論，以協助評估每個詞彙單位是否被隱喻性地使用。"
+    },
+    {
+      "id": "p11",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "It should be noted that an established abstract dictionary meaning does not automatically make an expression non-metaphorical. According to Lakoff and Johnson’s Conceptual Metaphor Theory, a conceptual metaphor involves a systematic mapping from the source domain to the target domain. The source domain usually refers to concrete, familiar, or physical experiences that serve as the basis for mapping, while the target domain refers to abstract or complex concepts that are understood in terms of the source domain.",
+      "zh-Hant": "須注意，既有的抽象詞典義不會自動使一個表達成為非隱喻。依 Lakoff 與 Johnson 的概念隱喻理論，概念隱喻涉及從來源域到目標域的系統性映射。來源域通常指具體、熟悉或身體經驗，作為映射的基礎；目標域則指透過來源域理解的抽象或複雜概念。"
+    },
+    {
+      "id": "p12",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Lakoff and Johnson (1980) proposed three main types of conceptual metaphors: structural metaphors (understanding one concept in terms of the structure of another), ontological metaphors (understanding abstract concepts in terms of entities, substances or containers), and orientational metaphors (understanding concepts in terms of spatial orientation). Based on their theoretical framework, this research further classifies metaphorical expressions in financial news into five more specific categories according to their source domains: Vertical Orientation, Journey, Health and Life, War and Combat, and Natural Phenomena.",
+      "zh-Hant": "Lakoff 與 Johnson（1980）提出三種主要的概念隱喻：結構隱喻（以另一概念的結構理解某一概念）、本體隱喻（以實體、物質或容器理解抽象概念）與方位隱喻（以空間方位理解概念）。依其理論框架，本研究進一步依來源域，將財經新聞中的隱喻表達分為五個較具體的類別：垂直方位、旅程、健康與生命、戰爭與戰鬥，以及自然現象。"
+    },
+    {
+      "id": "p13",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Given that the research focuses on metaphorical expressions in financial news, the original Metaphor Identification Procedure proposed by Pragglejaz Group (2007) is adapted to better meet the research requirements. The detailed procedures are as follows:",
+      "zh-Hant": "由於本研究聚焦於財經新聞中的隱喻表達，故改編 Pragglejaz Group（2007）提出的原始隱喻辨識程序，以更符合研究需求。具體程序如下："
+    },
+    {
+      "id": "p14",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "1. Read the complete sentence and necessary surrounding context.",
+      "zh-Hant": "1. 閱讀完整句子及必要的上下文。"
+    },
+    {
+      "id": "p15",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "2. Establish the lexical unit.",
+      "zh-Hant": "2. 確立詞彙單位。"
+    },
+    {
+      "id": "p16",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "3. Determine its contextual meaning.",
+      "zh-Hant": "3. 判定其上下文義。"
+    },
+    {
+      "id": "p17",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "4. Determine a more basic contemporary meaning.",
+      "zh-Hant": "4. 判定其較基本的當代義。"
+    },
+    {
+      "id": "p18",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "5. Establish the contrast between the two meanings.",
+      "zh-Hant": "5. 確立兩種意義之間的對比。"
+    },
+    {
+      "id": "p19",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "6. Determine whether the contextual meaning can be understood through comparison with the basic meaning and identify the cross-domain mapping.",
+      "zh-Hant": "6. 判定上下文義是否能透過與基本義的比較來理解，並辨識跨域映射。"
+    },
+    {
+      "id": "p20",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "7. Record the evidence and the economic target domain.",
+      "zh-Hant": "7. 記錄證據與經濟目標域。"
+    },
+    {
+      "id": "p21",
+      "kind": "list",
+      "level": 0,
+      "style": "a0",
+      "en": "8. Mark cases with insufficient evidence as uncertain.",
+      "zh-Hant": "8. 將證據不足的案例標為不確定。"
+    },
+    {
+      "id": "p22",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Based on the procedures above, the metaphorical analysis of each source-language expression is recorded in the final corpus using the following fields:",
+      "zh-Hant": "依上述程序，最終語料庫使用下列欄位記錄每個來源語表達的隱喻分析："
+    },
+    {
+      "id": "p23",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "source_expression",
+      "zh-Hant": "source_expression"
+    },
+    {
+      "id": "p24",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "source_locator",
+      "zh-Hant": "source_locator"
+    },
+    {
+      "id": "p25",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "raw_source_locator",
+      "zh-Hant": "raw_source_locator"
+    },
+    {
+      "id": "p26",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "source_basic_meaning",
+      "zh-Hant": "source_basic_meaning"
+    },
+    {
+      "id": "p27",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "source_contextual_meaning",
+      "zh-Hant": "source_contextual_meaning"
+    },
+    {
+      "id": "p28",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "source_mip_evidence",
+      "zh-Hant": "source_mip_evidence"
+    },
+    {
+      "id": "p29",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "conceptual_mapping",
+      "zh-Hant": "conceptual_mapping"
+    },
+    {
+      "id": "p30",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Since only source-language expressions identified as metaphorical are included in the final corpus, their metaphorical status is not recorded as a separate field in the final dataset.",
+      "zh-Hant": "由於最終語料庫僅納入經辨識為隱喻的來源語表達，其隱喻狀態不另設獨立欄位記錄於最終資料集。"
+    },
+    {
+      "id": "p31",
+      "kind": "heading",
+      "level": 3,
+      "style": "FirstParagraph",
+      "en": "3.2 Target-language MIP",
+      "zh-Hant": "3.2 目標語 MIP"
+    },
+    {
+      "id": "p32",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "The same principles outlined in Section 3.1 are applied to Chinese translations, and the metaphorical analysis of each target-language expression is recorded using the following fields:",
+      "zh-Hant": "第 3.1 節所述原則同樣適用於中文翻譯，並以下列欄位記錄每個目標語表達的隱喻分析："
+    },
+    {
+      "id": "p33",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "target_expression",
+      "zh-Hant": "target_expression"
+    },
+    {
+      "id": "p34",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "target_locator",
+      "zh-Hant": "target_locator"
+    },
+    {
+      "id": "p35",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "raw_target_locator",
+      "zh-Hant": "raw_target_locator"
+    },
+    {
+      "id": "p36",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "target_basic_meaning",
+      "zh-Hant": "target_basic_meaning"
+    },
+    {
+      "id": "p37",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "target_contextual_meaning",
+      "zh-Hant": "target_contextual_meaning"
+    },
+    {
+      "id": "p38",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "target_mip_evidence",
+      "zh-Hant": "target_mip_evidence"
+    },
+    {
+      "id": "p39",
+      "kind": "code",
+      "level": 0,
+      "style": "a0",
+      "en": "target_metaphor_status (metaphorical or non-metaphorical in resolved cases; uncertain cases are excluded)",
+      "zh-Hant": "target_metaphor_status（已判定案例記為 metaphorical 或 non-metaphorical；不確定案例予以排除）"
+    },
+    {
+      "id": "p40",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Similarly, when assessing Chinese metaphorical expressions, particular attention is paid to conventional Chinese wording, as an established abstract dictionary meaning does not automatically make an expression non-metaphorical. Unlike source-language expressions, the metaphorical status of target-language expressions is recorded separately because it informs translation-strategy classification.",
+      "zh-Hant": "同樣地，評估中文隱喻表達時，須特別注意常規中文措辭，因為既有的抽象詞典義不會自動使表達成為非隱喻。不同於來源語表達，目標語表達的隱喻狀態須另行記錄，因其會影響翻譯策略分類。"
+    },
+    {
+      "id": "p41",
+      "kind": "heading",
+      "level": 2,
+      "style": "FirstParagraph",
+      "en": "4. Financial-domain relevance",
+      "zh-Hant": "4. 財經領域相關性"
+    },
+    {
+      "id": "p42",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Given that this research mainly focuses on conceptual metaphors in the financial domain, a further assessment of whether metaphorical expressions are contextually related to the financial domain is required. That is to say, this research includes metaphorical expressions directly related to the following areas:",
+      "zh-Hant": "由於本研究主要聚焦財經領域的概念隱喻，因此須進一步評估隱喻表達是否在上下文中與財經領域相關。換言之，本研究納入直接與下列領域相關的隱喻表達："
+    },
+    {
+      "id": "p43",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Financial markets and regulation;",
+      "zh-Hant": "金融市場與監管；"
+    },
+    {
+      "id": "p44",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Corporate activity and commercial competition;",
+      "zh-Hant": "企業活動與商業競爭；"
+    },
+    {
+      "id": "p45",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Investment and resource development;",
+      "zh-Hant": "投資與資源開發；"
+    },
+    {
+      "id": "p46",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Labour markets and labour relations;",
+      "zh-Hant": "勞動市場與勞資關係；"
+    },
+    {
+      "id": "p47",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Economic policy and business transactions.",
+      "zh-Hant": "經濟政策與商業交易。"
+    },
+    {
+      "id": "p48",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Thus, the relevance of metaphorical expressions to the financial domain should be assessed based on the target domain in the conceptual mapping rather than the title or general topic of the news article. Metaphorical expressions primarily describing other domains (e.g. demographic, military, political and social issues) will not be included in the final corpus. Therefore, metaphor identification and financial-domain relevance are treated as two separate decisions in this research.",
+      "zh-Hant": "因此，隱喻表達與財經領域的相關性應依概念映射中的目標域判定，而非依新聞標題或一般主題判定。主要描述其他領域（例如人口、軍事、政治與社會議題）的隱喻表達不納入最終語料庫。故本研究將隱喻辨識與財經領域相關性視為兩項各自獨立的判定。"
+    },
+    {
+      "id": "p49",
+      "kind": "heading",
+      "level": 2,
+      "style": "a0",
+      "en": "5. Final metaphor categories",
+      "zh-Hant": "5. 最終隱喻類別"
+    },
+    {
+      "id": "p50",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Examples labelled “PILOT” are drawn from the pilot study; “FINAL” examples refer to stable entry IDs in the frozen V4 corpus. “Context row” and “Calibration” identify preliminary examples outside the final sample. Constructed examples are illustrative only. Researcher adjudication does not by itself establish manual source verification. The examples document existing operational decisions rather than introduce new classification rules.",
+      "zh-Hant": "「PILOT」示例取自先導研究；「FINAL」示例指凍結 V4 語料庫中的正式條目編號。「Context row」及「Calibration」標示最終樣本以外的初步示例。構築示例僅供說明。研究者裁定本身不構成人工來源核驗。這些示例記錄既有的操作判定，不引入新的分類規則。"
+    },
+    {
+      "id": "p51",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "The annotation framework consists of two independent classification dimensions: five conceptual metaphor categories and six translation strategy categories. Each eligible entry is assigned one category in each dimension.",
+      "zh-Hant": "標註框架包含兩個彼此獨立的分類維度：五個概念隱喻類別與六個翻譯策略類別。每個合格條目在每個維度各獲分配一個類別。"
+    },
+    {
+      "id": "p52",
+      "kind": "heading",
+      "level": 3,
+      "style": "a0",
+      "en": "M1: Vertical Orientation Metaphor",
+      "zh-Hant": "M1：垂直方位隱喻"
+    },
+    {
+      "id": "t53",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Using spatial movement or position to describe abstract changes in economic quantity, value or status."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation informed by Lakoff and Johnson (1980) and MIP."
+        ],
+        [
+          "Decision rule",
+          "Require spatial movement or position to map onto economic quantity, value or status, including changes in these dimensions."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "使用空間移動或位置描述經濟數量、價值或狀態的抽象變化。"
+        ],
+        [
+          "理論依據",
+          "參考 Lakoff 與 Johnson（1980）及 MIP 所作的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有空間移動或位置映射至經濟數量、價值或狀態，包括這些維度的變化。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p54",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "M2: Journey Metaphor",
+      "zh-Hant": "M2：旅程隱喻"
+    },
+    {
+      "id": "t55",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Using the imagery of a journey or a path to describe economic development or progress in economic and business processes."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation informed by Lakoff and Johnson (1980) and MIP."
+        ],
+        [
+          "Decision rule",
+          "Require route/progress imagery mapped to a financial, business, or policy process."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "使用旅程或路徑意象描述經濟發展，或經濟與商業過程中的進展。"
+        ],
+        [
+          "理論依據",
+          "參考 Lakoff 與 Johnson（1980）及 MIP 所作的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有路徑或進展意象映射至財務、商業或政策過程。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p56",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "M3: Health and Life Metaphor",
+      "zh-Hant": "M3：健康與生命隱喻"
+    },
+    {
+      "id": "t57",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Using imagery related to the life, health and illness of living organisms to describe economic conditions or activities."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation informed by Lakoff and Johnson (1980) and MIP."
+        ],
+        [
+          "Decision rule",
+          "Require a meaningful health/illness/recovery/life mapping. General suffering or hardship alone is insufficient."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "使用生物的生命、健康與疾病意象描述經濟狀況或活動。"
+        ],
+        [
+          "理論依據",
+          "參考 Lakoff 與 Johnson（1980）及 MIP 所作的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有具意義的健康、疾病、康復或生命映射；一般受苦或困難本身不足。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p58",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "M4: War and Combat Metaphor",
+      "zh-Hant": "M4：戰爭與戰鬥隱喻"
+    },
+    {
+      "id": "t59",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Using imagery related to war and combat to describe economic competition or conflict."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation informed by Lakoff and Johnson (1980) and MIP."
+        ],
+        [
+          "Decision rule",
+          "Require war or combat imagery to be mapped onto economic competition or conflict in financial, commercial, regulatory or business contexts."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "使用戰爭與戰鬥意象描述經濟競爭或衝突。"
+        ],
+        [
+          "理論依據",
+          "參考 Lakoff 與 Johnson（1980）及 MIP 所作的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有戰爭或戰鬥意象映射至財務、商業、監管或企業語境中的經濟競爭或衝突。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p60",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "M5: Natural Phenomena Metaphor",
+      "zh-Hant": "M5：自然現象隱喻"
+    },
+    {
+      "id": "t61",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Using imagery related to natural phenomena and forces to describe economic development, economic conditions or market changes."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation informed by Lakoff and Johnson (1980) and MIP."
+        ],
+        [
+          "Decision rule",
+          "Require a natural image or force to map onto an economic, business, or labour target."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "使用自然現象與自然力量意象描述經濟發展、經濟狀況或市場變化。"
+        ],
+        [
+          "理論依據",
+          "參考 Lakoff 與 Johnson（1980）及 MIP 所作的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有自然意象或力量映射至經濟、商業或勞動目標。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p62",
+      "kind": "body",
+      "level": 0,
+      "style": "2",
+      "en": "It should be noted that any metaphorical expression that is related to the financial domain but does not belong to any of the five metaphor categories will not be included in the final corpus.",
+      "zh-Hant": "須注意，與財經領域相關但不屬於五個隱喻類別之一的隱喻表達，不納入最終語料庫。"
+    },
+    {
+      "id": "p63",
+      "kind": "heading",
+      "level": 2,
+      "style": "2",
+      "en": "6. Translation-strategy decision procedure",
+      "zh-Hant": "6. 翻譯策略判定程序"
+    },
+    {
+      "id": "p64",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "On the basis of Newmark’s (1988) metaphor translation framework, a more detailed set of operational coding rules is developed for this research. The specific procedures are as follows:",
+      "zh-Hant": "本研究以 Newmark（1988）的隱喻翻譯框架為基礎，建立更詳細的操作型編碼規則。具體程序如下："
+    },
+    {
+      "id": "p65",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Verify semantic alignment. If there is insufficient evidence of semantic alignment, the entry is marked as uncertain.",
+      "zh-Hant": "核實語意對齊。若語意對齊的證據不足，該條目標為不確定。"
+    },
+    {
+      "id": "p66",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "If both the metaphorical image and its relevant contextual meaning are omitted, as confirmed through wider-clause alignment, the entry is marked as T6.",
+      "zh-Hant": "若經較大子句對齊確認，隱喻意象及其相關上下文義皆被省略，該條目標為 T6。"
+    },
+    {
+      "id": "p67",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "If the original metaphorical image is retained or the metaphor is converted into a simile, with an additional explanation of its intended meaning, the entry is marked as T4.",
+      "zh-Hant": "若保留原隱喻意象，或將隱喻轉為明喻，並額外解釋其預期意義，該條目標為 T4。"
+    },
+    {
+      "id": "p68",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "If the metaphor is converted into an explicit simile while retaining its original image, the entry is marked as T3.",
+      "zh-Hant": "若隱喻轉為明示明喻，同時保留原意象，該條目標為 T3。"
+    },
+    {
+      "id": "p69",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "If the same or a materially equivalent metaphorical image is retained, the entry is marked as T1.",
+      "zh-Hant": "若保留相同或實質上等效的隱喻意象，該條目標為 T1。"
+    },
+    {
+      "id": "p70",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "If a materially different metaphorical image is used while preserving the intended meaning, the entry is marked as T2.",
+      "zh-Hant": "若使用實質上不同的隱喻意象，同時保留預期意義，該條目標為 T2。"
+    },
+    {
+      "id": "p71",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "If the metaphorical image is removed but its relevant meaning is conveyed in non-metaphorical language, the entry is marked as T5.",
+      "zh-Hant": "若去除隱喻意象，但以非隱喻語言傳達其相關意義，該條目標為 T5。"
+    },
+    {
+      "id": "p72",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "If competing interpretations remain unresolved, the entry is marked as uncertain, and the relevant evidence is recorded.",
+      "zh-Hant": "若競爭性詮釋仍未解決，該條目標為不確定，並記錄相關證據。"
+    },
+    {
+      "id": "p73",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "These coding rules are applied sequentially in the order presented above to minimise ambiguity and overlap.",
+      "zh-Hant": "上述編碼規則依序套用，以盡量減少歧義與重疊。"
+    },
+    {
+      "id": "p74",
+      "kind": "heading",
+      "level": 2,
+      "style": "2",
+      "en": "7. Translation strategies",
+      "zh-Hant": "7. 翻譯策略"
+    },
+    {
+      "id": "p75",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "This research adopts Newmark’s (1988) metaphor translation framework, adapting seven procedures into six operational categories by combining Procedures 4 and 7, which involve retaining the original image as a simile or metaphor with an explanation of its meaning. Exact procedure wording and page references remain to be verified.",
+      "zh-Hant": "本研究採用 Newmark（1988）的隱喻翻譯框架，將七項程序整合為六個操作類別，其中程序 4 與程序 7 合併，涵蓋保留原有意象的明喻或隱喻並補充其意義。程序原文措辭與頁碼仍待核實。"
+    },
+    {
+      "id": "p76",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Examples are drawn from the pilot study, frozen V4 corpus and preliminary calibration search. Constructed examples illustrate rules without an unambiguous authentic positive example and are excluded from corpus statistics. T3 and T4 have no confirmed instances in V4; T6 has one researcher-adjudicated boundary instance (FINAL-0797).",
+      "zh-Hant": "示例取自先導研究、凍結 V4 語料庫及初步校準搜尋。構築示例用於說明沒有明確真實正例的規則，並不納入語料庫統計。V4 中 T3 與 T4 均無經確認的實例；T6 有一項經研究者裁定的邊界案例（FINAL-0797）。"
+    },
+    {
+      "id": "p77",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "T1: Metaphor Retention",
+      "zh-Hant": "T1：保留隱喻"
+    },
+    {
+      "id": "t78",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Preserving the same or a substantially equivalent metaphorical image in the target language."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation of Newmark (1988), Procedure 1."
+        ],
+        [
+          "Decision rule",
+          "Require source-target image equivalence and a corresponding mapping."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "在目標語中保留相同或實質上等效的隱喻意象。"
+        ],
+        [
+          "理論依據",
+          "Newmark（1988）程序 1 的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有來源語與目標語的意象等效性及相應映射。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p79",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "T2: Metaphor Substitution",
+      "zh-Hant": "T2：轉換隱喻"
+    },
+    {
+      "id": "t80",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Replacing the image in the original metaphor with a different metaphorical image in the target language while preserving its intended meaning."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation of Newmark (1988), Procedure 2."
+        ],
+        [
+          "Decision rule",
+          "Require both expressions to be metaphorical in context and their images to differ substantially."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "以另一隱喻意象替換原隱喻的意象，同時保留目標語中的預期意義。"
+        ],
+        [
+          "理論依據",
+          "Newmark（1988）程序 2 的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須兩個表達在語境中皆為隱喻，且其意象有實質差異。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p81",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "T3: Conversion to Simile",
+      "zh-Hant": "T3：明喻化"
+    },
+    {
+      "id": "t82",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Converting the original metaphor into a simile by using explicit comparison markers while preserving the original metaphorical image."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation of Newmark (1988), Procedure 3."
+        ],
+        [
+          "Decision rule",
+          "Require an explicit comparison construction and source-image retention."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "使用明示比較標記將原隱喻轉為明喻，同時保留原隱喻意象。"
+        ],
+        [
+          "理論依據",
+          "Newmark（1988）程序 3 的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有明示比較結構並保留來源意象。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p83",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "T4: Metaphor or Simile with Explication",
+      "zh-Hant": "T4：隱喻或明喻加釋義"
+    },
+    {
+      "id": "t84",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Preserving the original metaphorical image or converting the original metaphor into a simile, while adding an explanation of its intended meaning to ensure clarity."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation of Newmark (1988), Procedures 4 and 7."
+        ],
+        [
+          "Decision rule",
+          "Require both image retention and explanation beyond ordinary grammatical restructuring."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "保留原隱喻意象，或將原隱喻轉為明喻，並補充其預期意義的解釋以確保清楚。"
+        ],
+        [
+          "理論依據",
+          "Newmark（1988）程序 4 與 7 的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須同時保留意象，並加入超出一般語法重組的解釋。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p85",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "T5: Demetaphorisation",
+      "zh-Hant": "T5：去隱喻化"
+    },
+    {
+      "id": "t86",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Explaining or paraphrasing the original metaphor in non-metaphorical language to convey its intended meaning."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation of Newmark (1988), Procedure 5."
+        ],
+        [
+          "Decision rule",
+          "Require semantic alignment and the removal of the original metaphorical image, with its intended meaning conveyed in non-metaphorical language rather than through another metaphorical image."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "以非隱喻語言解釋或改述原隱喻，以傳達其預期意義。"
+        ],
+        [
+          "理論依據",
+          "Newmark（1988）程序 5 的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有語意對齊並去除原隱喻意象，且以非隱喻語言而非另一隱喻意象傳達預期意義。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p87",
+      "kind": "heading",
+      "level": 3,
+      "style": "3",
+      "en": "T6: Deletion",
+      "zh-Hant": "T6：省略"
+    },
+    {
+      "id": "t88",
+      "kind": "table",
+      "rows": [
+        [
+          "Element",
+          "Codebook entry"
+        ],
+        [
+          "Definition",
+          "Omitting both the original metaphorical image and its relevant contextual meaning from the target text."
+        ],
+        [
+          "Theoretical basis",
+          "Operational adaptation of Newmark (1988), Procedure 6."
+        ],
+        [
+          "Decision rule",
+          "Require verified wider-clause alignment and sufficient evidence that both the original metaphorical image and its relevant contextual meaning are omitted."
+        ],
+        [
+          "Positive example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Negative example",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "Boundary example and rationale",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "要素",
+          "編碼簿條目"
+        ],
+        [
+          "定義",
+          "在目標文本中同時省略原隱喻意象及其相關上下文義。"
+        ],
+        [
+          "理論依據",
+          "Newmark（1988）程序 6 的操作化改編。"
+        ],
+        [
+          "判定規則",
+          "須有已核實的較大子句對齊，並有充分證據顯示原隱喻意象與其相關上下文義均被省略。"
+        ],
+        [
+          "正向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "反向示例",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "邊界示例與理由",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p89",
+      "kind": "heading",
+      "level": 2,
+      "style": "2",
+      "en": "8. Limited calibration search for T3, T4, and T6",
+      "zh-Hant": "8. T3、T4 與 T6 的有限校準搜尋"
+    },
+    {
+      "id": "p90",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "The search used the existing 50 keyword rules and eligible-article filter. It did not create a new random sample.",
+      "zh-Hant": "此次搜尋使用既有的 50 條關鍵詞規則與合格文章篩選條件，並未建立新的隨機樣本。"
+    },
+    {
+      "id": "p91",
+      "kind": "body",
+      "level": 0,
+      "style": "Compact",
+      "en": "T3 candidate discovery: Chinese paragraphs containing 像, 如同, 犹如, 宛如, or 似的 produced 1,539 keyword co-occurrences. The first 12 deterministic co-occurrences were reviewed; none had an explicit simile corresponding to the selected English metaphor. Final V4 count: 0.",
+      "zh-Hant": "T3 候選搜尋：含有「像、如同、猶如、宛如、似的」的中文段落共產生 1,539 個關鍵詞共現。依固定順序檢視前 12 個共現，均未發現與所選英文隱喻相對應的明確明喻。V4 最終計數：0。"
+    },
+    {
+      "id": "p92",
+      "kind": "body",
+      "level": 0,
+      "style": "Compact",
+      "en": "T4 candidate discovery: paragraphs containing 也就是说, 换句话说, 换言之, 意味着, or 所谓 produced 1,229 co-occurrences. The first 12 were reviewed; none supplied a new metaphor-plus-explanation case. The existing economic milestones calibration remains a provisional calibration example. Final V4 count: 0; the provisional calibration example is not counted.",
+      "zh-Hant": "T4 候選搜尋：含有「也就是說、換句話說、換言之、意味著、所謂」的段落共產生 1,229 個共現。前 12 個共現均未提供新的隱喻加說明案例。既有的經濟里程碑校準示例仍屬暫定校準示例。V4 最終計數：0；暫定校準示例不計入。"
+    },
+    {
+      "id": "p93",
+      "kind": "heading",
+      "level": 3,
+      "style": "Compact",
+      "en": "T6: keyword-marker search is insufficient because T6 requires clause alignment and positive evidence of omission. No defensible T6 case was found in the pilot or limited calibration search. Subsequent V4 review confirmed FINAL-0797; see the T6 boundary example. Final V4 count: 1.",
+      "zh-Hant": "T6：僅依關鍵詞標記搜尋並不足夠，因為 T6 需要子句對齊及省略的正向證據。先導研究及有限校準搜尋均未發現可辯護的 T6 案例。後續 V4 檢視確認 FINAL-0797；參見 T6 邊界示例。V4 最終計數：1。"
+    },
+    {
+      "id": "p94",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "Exact source locations and bilingual excerpts for the nonqualifying calibration cases are recorded in reference_verification.md. Calibration examples remain separate from the final random sample; FINAL-0797 belongs to the final V4 corpus, not the calibration search.",
+      "zh-Hant": "不合格校準案例的準確來源位置及雙語摘錄記錄於 reference_verification.md。校準示例與最終隨機樣本分開；FINAL-0797 屬最終 V4 語料庫，不屬校準搜尋。"
+    },
+    {
+      "id": "p95",
+      "kind": "heading",
+      "level": 2,
+      "style": "FirstParagraph",
+      "en": "9. Confirmed pilot decisions",
+      "zh-Hant": "9. 已確認的先導判定"
+    },
+    {
+      "id": "p96",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "The final human-confirmed pilot retains 21 of 25 reviewed entries. Four entries were excluded because of uncertain metaphor identification or category assignment, or insufficient direct financial-domain relevance.",
+      "zh-Hant": "經最終人工確認的先導研究保留 25 個審查條目中的 21 個。四個條目因隱喻辨識或類別指派不確定，或與財經領域的直接相關性不足而被排除。"
+    },
+    {
+      "id": "t97",
+      "kind": "table",
+      "rows": [
+        [
+          "Final category",
+          "Retained"
+        ],
+        [
+          "M1",
+          "4"
+        ],
+        [
+          "M2",
+          "4"
+        ],
+        [
+          "M3",
+          "4"
+        ],
+        [
+          "M4",
+          "4"
+        ],
+        [
+          "M5",
+          "5"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "最終類別",
+          "保留"
+        ],
+        [
+          "M1",
+          "4"
+        ],
+        [
+          "M2",
+          "4"
+        ],
+        [
+          "M3",
+          "4"
+        ],
+        [
+          "M4",
+          "4"
+        ],
+        [
+          "M5",
+          "5"
+        ]
+      ]
+    },
+    {
+      "id": "t98",
+      "kind": "table",
+      "rows": [
+        [
+          "Final strategy",
+          "Retained"
+        ],
+        [
+          "T1",
+          "11"
+        ],
+        [
+          "T2",
+          "2"
+        ],
+        [
+          "T3",
+          "0"
+        ],
+        [
+          "T4",
+          "0"
+        ],
+        [
+          "T5",
+          "8"
+        ],
+        [
+          "T6",
+          "0"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "最終策略",
+          "保留"
+        ],
+        [
+          "T1",
+          "11"
+        ],
+        [
+          "T2",
+          "2"
+        ],
+        [
+          "T3",
+          "0"
+        ],
+        [
+          "T4",
+          "0"
+        ],
+        [
+          "T5",
+          "8"
+        ],
+        [
+          "T6",
+          "0"
+        ]
+      ]
+    },
+    {
+      "id": "p99",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "The category quotas were created for codebook testing. These counts do not estimate natural metaphor frequency. No T3, T4 or T6 cases were retained in the pilot; the final V4 results are reported separately in Section 11.",
+      "zh-Hant": "類別配額僅用於測試編碼簿，因此這些計數並不估計自然語言的隱喻頻率。先導研究未保留 T3、T4 或 T6 案例；最終 V4 結果另於第 11 節報告。"
+    },
+    {
+      "id": "p100",
+      "kind": "heading",
+      "level": 3,
+      "style": "a0",
+      "en": "9.1 Confirmed pilot boundary decisions",
+      "zh-Hant": "9.1 已確認的先導邊界判定"
+    },
+    {
+      "id": "p101",
+      "kind": "list",
+      "level": 0,
+      "style": "Compact",
+      "en": "PILOT-007: M1/T1. Rebound describes upward recovery in market value; 反弹 retains the bounce-back image.",
+      "zh-Hant": "PILOT-007：M1/T1。Rebound 描述市場價值的向上復甦；「反弹」保留回彈意象。"
+    },
+    {
+      "id": "p102",
+      "kind": "list",
+      "level": 0,
+      "style": "Compact",
+      "en": "PILOT-001: M3/T2. Biological restoration is interpreted as replaced by machine-starting imagery in 再次启动.",
+      "zh-Hant": "PILOT-001：M3/T2。生物性的復原被理解為由「再次启动」的機器啟動意象取代。"
+    },
+    {
+      "id": "p103",
+      "kind": "list",
+      "level": 0,
+      "style": "Compact",
+      "en": "PILOT-017: M5/T2. Storm imagery is interpreted as replaced by physical-instability imagery in 动荡.",
+      "zh-Hant": "PILOT-017：M5/T2。風暴意象被理解為由「动荡」的物理不穩定意象取代。"
+    },
+    {
+      "id": "p104",
+      "kind": "list",
+      "level": 0,
+      "style": "Compact",
+      "en": "PILOT-022: M4/T5. The context directly concerns EU banking regulation; 争取 removes the fight image while preserving the meaning.",
+      "zh-Hant": "PILOT-022：M4/T5。上下文直接涉及歐盟銀行監管；「争取」去除戰鬥意象，同時保留意義。"
+    },
+    {
+      "id": "p105",
+      "kind": "list",
+      "level": 0,
+      "style": "Compact",
+      "en": "PILOT-021: M5/T5. The context directly discusses wages, labour supply, and labour relations.",
+      "zh-Hant": "PILOT-021：M5/T5。上下文直接討論工資、勞動供給與勞資關係。"
+    },
+    {
+      "id": "p106",
+      "kind": "heading",
+      "level": 3,
+      "style": "FirstParagraph",
+      "en": "9.2 Confirmed boundary decisions from the final corpus",
+      "zh-Hant": "9.2 最終語料庫中已確認的邊界判定"
+    },
+    {
+      "id": "p107",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "The following researcher-adjudicated decisions supplement the pilot decisions. They record existing V4 classifications; they do not imply that every entry has undergone manual source verification. Full examples and analyses appear in Sections 5 and 7.",
+      "zh-Hant": "以下研究者裁定補充先導判定。這些記錄呈現既有 V4 分類，並不表示所有條目均已完成人工來源核驗。完整示例及分析見第 5 節與第 7 節。"
+    },
+    {
+      "id": "t108",
+      "kind": "table",
+      "rows": [
+        [
+          "Case number",
+          "Final decision",
+          "Boundary rationale"
+        ],
+        [
+          "FINAL-0091",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0840",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0918",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0938",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0295",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0075",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0701",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0617",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0982",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0797",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0346",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0766",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0849",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0964",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0568",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ],
+        [
+          "FINAL-0728",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]",
+          "[Restricted source example omitted from the public build. The complete authentic example remains in the private instructor repository.]"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "案例編號",
+          "最終判定",
+          "邊界理由"
+        ],
+        [
+          "FINAL-0091",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0840",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0918",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0938",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0295",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0075",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0701",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0617",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0982",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0797",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0346",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0766",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0849",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0964",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0568",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ],
+        [
+          "FINAL-0728",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]",
+          "[公開版本已省略受限來源示例；完整真實示例保留於私人教師儲存庫。]"
+        ]
+      ]
+    },
+    {
+      "id": "p109",
+      "kind": "heading",
+      "level": 2,
+      "style": "Compact",
+      "en": "10. Pilot verification status",
+      "zh-Hant": "10. 先導核驗狀態"
+    },
+    {
+      "id": "t110",
+      "kind": "table",
+      "rows": [
+        [
+          "Status dimension",
+          "Current state"
+        ],
+        [
+          "Human coding review",
+          "Completed"
+        ],
+        [
+          "Automatic corpus/source verification",
+          "Passed for 25 pilot entries"
+        ],
+        [
+          "Manual source verification",
+          "Completed"
+        ],
+        [
+          "human_checked",
+          "yes"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "狀態面向",
+          "目前狀態"
+        ],
+        [
+          "人工編碼檢視",
+          "已完成"
+        ],
+        [
+          "自動語料庫／來源核驗",
+          "25 個先導條目均通過"
+        ],
+        [
+          "人工來源核驗",
+          "已完成"
+        ],
+        [
+          "human_checked",
+          "yes"
+        ]
+      ]
+    },
+    {
+      "id": "p111",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "All 25 pilot entries have undergone human coding review, automatic source verification and manual source verification. However, independent double coding was not conducted, and inter-coder reliability was not calculated.",
+      "zh-Hant": "全部 25 個先導條目均已完成人工編碼檢視、自動來源核驗及人工來源核驗。然而，本研究未進行獨立雙編碼，亦未計算編碼者間信度。"
+    },
+    {
+      "id": "p112",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "The pilot study was designed to test and refine the codebook. Therefore, the category and strategy distributions in the pilot sample should not be interpreted as natural-frequency estimates.",
+      "zh-Hant": "先導研究旨在測試及修訂編碼簿，因此先導樣本中的類別與策略分布不應解釋為自然頻率估計。"
+    },
+    {
+      "id": "p113",
+      "kind": "heading",
+      "level": 2,
+      "style": "a0",
+      "en": "11. Final corpus status",
+      "zh-Hant": "11. 最終語料庫狀態"
+    },
+    {
+      "id": "p114",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "The frozen V4 corpus contains 1,000 eligible bilingual entries: 100 manually verified (human_checked = yes) and 900 not manually verified (human_checked = no), representing 10% verification coverage. The verification comprises two random samples of 50 retained entries from the original and added 500-entry groups, respectively. Independent double coding was not conducted and inter-coder reliability was not calculated.",
+      "zh-Hant": "凍結 V4 語料庫包含 1,000 個合格雙語條目：100 個已完成人工核驗（human_checked = yes），900 個尚未人工核驗（human_checked = no），核驗覆蓋率為 10%。核驗由原始 500 條與新增 500 條兩組中各抽取 50 個保留條目構成。本研究未進行獨立雙編碼，亦未計算編碼者間信度。"
+    },
+    {
+      "id": "p115",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Quality-control note: Five targeted V3 corrections were adjudicated before V4 expansion: FINAL-0075, FINAL-0094, FINAL-0115 and FINAL-0122 were changed from T5 to T2; the alignment of FINAL-0059 was corrected. V4 is frozen. This codebook documents existing decisions and does not modify the corpus or its annotations.",
+      "zh-Hant": "品質控制說明：V4 擴充前已裁定五項針對性 V3 修正：FINAL-0075、FINAL-0094、FINAL-0115 與 FINAL-0122 由 T5 改為 T2，並修正 FINAL-0059 的對齊。V4 已凍結；本編碼簿記錄既有判定，不修改語料庫或其標註。"
+    },
+    {
+      "id": "p116",
+      "kind": "heading",
+      "level": 3,
+      "style": "a0",
+      "en": "11.1 Metaphor category distribution (RQ1)",
+      "zh-Hant": "11.1 隱喻類別分布（RQ1）"
+    },
+    {
+      "id": "t117",
+      "kind": "table",
+      "rows": [
+        [
+          "Category",
+          "Frequency",
+          "Percentage"
+        ],
+        [
+          "M1 Vertical Orientation",
+          "664",
+          "66.4%"
+        ],
+        [
+          "M2 Journey",
+          "110",
+          "11.0%"
+        ],
+        [
+          "M3 Health and Life",
+          "97",
+          "9.7%"
+        ],
+        [
+          "M4 War and Combat",
+          "85",
+          "8.5%"
+        ],
+        [
+          "M5 Natural Phenomena",
+          "44",
+          "4.4%"
+        ],
+        [
+          "Total",
+          "1000",
+          "100.0%"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "類別",
+          "頻率",
+          "百分比"
+        ],
+        [
+          "M1 垂直方向",
+          "664",
+          "66.4%"
+        ],
+        [
+          "M2 旅程",
+          "110",
+          "11.0%"
+        ],
+        [
+          "M3 健康與生命",
+          "97",
+          "9.7%"
+        ],
+        [
+          "M4 戰爭與戰鬥",
+          "85",
+          "8.5%"
+        ],
+        [
+          "M5 自然現象",
+          "44",
+          "4.4%"
+        ],
+        [
+          "總計",
+          "1000",
+          "100.0%"
+        ]
+      ]
+    },
+    {
+      "id": "p118",
+      "kind": "heading",
+      "level": 3,
+      "style": "FirstParagraph",
+      "en": "11.2 Translation strategy distribution (RQ2)",
+      "zh-Hant": "11.2 翻譯策略分布（RQ2）"
+    },
+    {
+      "id": "t119",
+      "kind": "table",
+      "rows": [
+        [
+          "Strategy",
+          "Frequency",
+          "Percentage"
+        ],
+        [
+          "T1 Metaphor Retention",
+          "729",
+          "72.9%"
+        ],
+        [
+          "T2 Metaphor Substitution",
+          "35",
+          "3.5%"
+        ],
+        [
+          "T3 Conversion to Simile",
+          "0",
+          "0.0%"
+        ],
+        [
+          "T4 Metaphor or Simile with Explication",
+          "0",
+          "0.0%"
+        ],
+        [
+          "T5 Demetaphorisation",
+          "235",
+          "23.5%"
+        ],
+        [
+          "T6 Deletion",
+          "1",
+          "0.1%"
+        ],
+        [
+          "Total",
+          "1000",
+          "100.0%"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "策略",
+          "頻率",
+          "百分比"
+        ],
+        [
+          "T1 隱喻保留",
+          "729",
+          "72.9%"
+        ],
+        [
+          "T2 隱喻替換",
+          "35",
+          "3.5%"
+        ],
+        [
+          "T3 轉為明喻",
+          "0",
+          "0.0%"
+        ],
+        [
+          "T4 隱喻或明喻加說明",
+          "0",
+          "0.0%"
+        ],
+        [
+          "T5 去隱喻化",
+          "235",
+          "23.5%"
+        ],
+        [
+          "T6 省略",
+          "1",
+          "0.1%"
+        ],
+        [
+          "總計",
+          "1000",
+          "100.0%"
+        ]
+      ]
+    },
+    {
+      "id": "p120",
+      "kind": "heading",
+      "level": 3,
+      "style": "FirstParagraph",
+      "en": "11.3 Category–strategy cross-tabulation (RQ3)",
+      "zh-Hant": "11.3 類別—策略交叉表（RQ3）"
+    },
+    {
+      "id": "t121",
+      "kind": "table",
+      "rows": [
+        [
+          "Category",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6",
+          "Total"
+        ],
+        [
+          "M1",
+          "492",
+          "11",
+          "0",
+          "0",
+          "160",
+          "1",
+          "664"
+        ],
+        [
+          "M2",
+          "69",
+          "4",
+          "0",
+          "0",
+          "37",
+          "0",
+          "110"
+        ],
+        [
+          "M3",
+          "71",
+          "14",
+          "0",
+          "0",
+          "12",
+          "0",
+          "97"
+        ],
+        [
+          "M4",
+          "64",
+          "3",
+          "0",
+          "0",
+          "18",
+          "0",
+          "85"
+        ],
+        [
+          "M5",
+          "33",
+          "3",
+          "0",
+          "0",
+          "8",
+          "0",
+          "44"
+        ],
+        [
+          "Total",
+          "729",
+          "35",
+          "0",
+          "0",
+          "235",
+          "1",
+          "1000"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "類別",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6",
+          "總計"
+        ],
+        [
+          "M1",
+          "492",
+          "11",
+          "0",
+          "0",
+          "160",
+          "1",
+          "664"
+        ],
+        [
+          "M2",
+          "69",
+          "4",
+          "0",
+          "0",
+          "37",
+          "0",
+          "110"
+        ],
+        [
+          "M3",
+          "71",
+          "14",
+          "0",
+          "0",
+          "12",
+          "0",
+          "97"
+        ],
+        [
+          "M4",
+          "64",
+          "3",
+          "0",
+          "0",
+          "18",
+          "0",
+          "85"
+        ],
+        [
+          "M5",
+          "33",
+          "3",
+          "0",
+          "0",
+          "8",
+          "0",
+          "44"
+        ],
+        [
+          "總計",
+          "729",
+          "35",
+          "0",
+          "0",
+          "235",
+          "1",
+          "1000"
+        ]
+      ]
+    },
+    {
+      "id": "p122",
+      "kind": "heading",
+      "level": 3,
+      "style": "FirstParagraph",
+      "en": "11.4 Within-category strategy percentages",
+      "zh-Hant": "11.4 各類別內部策略百分比"
+    },
+    {
+      "id": "t123",
+      "kind": "table",
+      "rows": [
+        [
+          "Category",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        [
+          "M1",
+          "74.1%",
+          "1.7%",
+          "0.0%",
+          "0.0%",
+          "24.1%",
+          "0.2%"
+        ],
+        [
+          "M2",
+          "62.7%",
+          "3.6%",
+          "0.0%",
+          "0.0%",
+          "33.6%",
+          "0.0%"
+        ],
+        [
+          "M3",
+          "73.2%",
+          "14.4%",
+          "0.0%",
+          "0.0%",
+          "12.4%",
+          "0.0%"
+        ],
+        [
+          "M4",
+          "75.3%",
+          "3.5%",
+          "0.0%",
+          "0.0%",
+          "21.2%",
+          "0.0%"
+        ],
+        [
+          "M5",
+          "75.0%",
+          "6.8%",
+          "0.0%",
+          "0.0%",
+          "18.2%",
+          "0.0%"
+        ]
+      ],
+      "zh-Hant": [
+        [
+          "類別",
+          "T1",
+          "T2",
+          "T3",
+          "T4",
+          "T5",
+          "T6"
+        ],
+        [
+          "M1",
+          "74.1%",
+          "1.7%",
+          "0.0%",
+          "0.0%",
+          "24.1%",
+          "0.2%"
+        ],
+        [
+          "M2",
+          "62.7%",
+          "3.6%",
+          "0.0%",
+          "0.0%",
+          "33.6%",
+          "0.0%"
+        ],
+        [
+          "M3",
+          "73.2%",
+          "14.4%",
+          "0.0%",
+          "0.0%",
+          "12.4%",
+          "0.0%"
+        ],
+        [
+          "M4",
+          "75.3%",
+          "3.5%",
+          "0.0%",
+          "0.0%",
+          "21.2%",
+          "0.0%"
+        ],
+        [
+          "M5",
+          "75.0%",
+          "6.8%",
+          "0.0%",
+          "0.0%",
+          "18.2%",
+          "0.0%"
+        ]
+      ]
+    },
+    {
+      "id": "p124",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "Percentages in Section 11.4 use each metaphor category as the denominator; rounding may affect totals. Retention dominates all five categories. Journey has the highest demetaphorisation rate (37/110, 33.6%). Health and Life has the highest combined retention and substitution rate (85/97, 87.6%). Overall, T1 and T2 account for 764/1,000 (76.4%). This combined measure includes both retained and substituted images, not retention alone.",
+      "zh-Hant": "第 11.4 節百分比以各隱喻類別為分母；四捨五入可能影響總和。五個類別均以保留策略為主。Journey 的去除隱喻比例最高（37/110，33.6%）。Health and Life 的保留與替換合計比例最高（85/97，87.6%）。整體而言，T1 與 T2 合計 764/1,000（76.4%）。此合併指標同時包括保留與替換的意象，並非僅指保留。"
+    },
+    {
+      "id": "p125",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "T3 and T4 have no confirmed entries in V4. The sole T6 entry is FINAL-0797. These are descriptive sample findings, not evidence that any strategy never occurs in financial news. Keyword-based retrieval, unequal category sizes and partial manual verification limit generalisation.",
+      "zh-Hant": "V4 中 T3 與 T4 均無經確認的條目。唯一的 T6 條目為 FINAL-0797。這些是描述性樣本結果，不能證明任何策略從未出現於財經新聞。關鍵詞式檢索、類別規模不均及部分人工核驗均限制研究結果的推論範圍。"
+    },
+    {
+      "id": "p126",
+      "kind": "heading",
+      "level": 2,
+      "style": "FirstParagraph",
+      "en": "12. References",
+      "zh-Hant": "12. 參考文獻"
+    },
+    {
+      "id": "p127",
+      "kind": "body",
+      "level": 0,
+      "style": "FirstParagraph",
+      "en": "Lakoff, G., & Johnson, M. (1980). Metaphors we live by. University of Chicago Press.",
+      "zh-Hant": "Lakoff, G., & Johnson, M. (1980). Metaphors we live by. University of Chicago Press."
+    },
+    {
+      "id": "p128",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Newmark, P. (1988). Approaches to translation. Prentice Hall.",
+      "zh-Hant": "Newmark, P.（1988）。《Approaches to translation》。Prentice Hall。"
+    },
+    {
+      "id": "p129",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Pragglejaz Group. (2007). MIP: A method for identifying metaphorically used words in discourse. Metaphor and Symbol, 22(1), 1–39. https://doi.org/10.1080/10926480709336752",
+      "zh-Hant": "Pragglejaz Group. (2007). MIP: A method for identifying metaphorically used words in discourse. Metaphor and Symbol, 22(1), 1–39. https://doi.org/10.1080/10926480709336752"
+    },
+    {
+      "id": "p130",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Turenne, N. (2021). Financial News dataset for text mining [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5591908",
+      "zh-Hant": "Turenne, N. (2021). Financial News dataset for text mining [Data set]. Zenodo. https://doi.org/10.5281/zenodo.5591908"
+    },
+    {
+      "id": "p131",
+      "kind": "body",
+      "level": 0,
+      "style": "a0",
+      "en": "Editorial note: The researcher selected Newmark (1988); exact procedure wording and page references remain to be verified. Public reuse rights for underlying news excerpts remain unresolved. This revision does not alter the frozen corpus or its annotations.",
+      "zh-Hant": "編輯說明：研究者選用 Newmark（1988）；程序原文措辭及頁碼仍待核實。新聞摘錄的公開再利用權利尚未解決。本次修訂不改變凍結語料庫或其標註。"
+    }
+  ]
+}
